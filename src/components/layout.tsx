@@ -158,7 +158,7 @@ export function Hero() {
             event.currentTarget.style.removeProperty('--turn-y')
           }}>
             <img
-              src={profile.portrait ?? publicAsset('media/hero-monogram.webp')}
+              src={profile.portrait ?? publicAsset('media/gold-sculpture.jpg')}
               alt={profile.portrait ? 'Professional portrait of Dhruv Aggarwal' : ''}
               fetchPriority="high"
               width="800"
