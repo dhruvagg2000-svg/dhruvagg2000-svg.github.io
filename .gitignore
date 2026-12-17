@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.prerender/
+data/
+.env
+test-results/
+*.tsbuildinfo
+.env.*
+!.env.example
+playwright-report/
+*.sqlite
+*.sqlite-*
