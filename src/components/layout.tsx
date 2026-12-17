@@ -9,7 +9,7 @@ const strengthIcons = { layers: Layers3, design: PenTool, sparkles: Sparkles }
 export function Brand() {
   return (
     <a className="brand" href="#home" aria-label="Dhruv Aggarwal, home">
-      <img className="brand-mark" src={publicAsset('media/da-monogram.png')} width="36" height="36" alt="" />
+      <img className="brand-mark" src={publicAsset('media/da-monogram.png?v=gold')} width="44" height="34" alt="" />
       <span>Dhruv<span className="brand-second"> Aggarwal</span><span className="accent">.</span></span>
     </a>
   )

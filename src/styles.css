@@ -73,7 +73,8 @@ img { display: block; max-width: 100%; }
 }
 .header-inner { height: 74px; gap: 24px; }
 .brand { display: inline-flex; align-items: center; gap: 11px; font-family: var(--display); font-size: 16px; font-weight: 650; letter-spacing: -0.035em; white-space: nowrap; }
-.brand-mark { width: 38px; height: 38px; object-fit: contain; flex: none; }
+.brand-mark { width: 44px; height: 34px; padding: 3px; object-fit: contain; flex: none; }
+:root[data-theme="light"] .brand-mark { background: var(--charcoal); border-radius: 5px; }
 .nav { display: flex; align-items: center; gap: clamp(19px, 2.5vw, 40px); margin-left: auto; margin-right: auto; }
 .nav a { position: relative; padding: 24px 0; color: var(--muted); font-size: 13px; font-weight: 650; }
 .nav a:hover, .nav a[aria-current] { color: var(--accent); }
