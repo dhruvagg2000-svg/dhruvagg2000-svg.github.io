@@ -55,7 +55,7 @@ function ProjectDialog({ project, close }: { project: Project | null; close: () 
           {project.video ? (
             <video className="project-video" src={project.video} poster={project.image} controls playsInline preload="none" aria-label={project.title} />
           ) : (
-            <div className={`dialog-image media-${project.id}`}><ProjectVisual project={project} /></div>
+            <div className={`dialog-image media-${project.id}${project.category === 'Branding' ? ' dialog-image-creative' : ''}`}><ProjectVisual project={project} /></div>
           )}
           <div className="dialog-body">
             <p className="eyebrow"><span />{project.client}</p>
@@ -107,9 +107,13 @@ export function Projects() {
               {items.map(project => (
                 <Reveal className="project-reveal" key={project.id}>
                   <article className="project-card">
-                    <div className={`project-media media-${project.id}${project.video ? ' project-media-reel' : ''}`}>
+                    <div className={`project-media media-${project.id}${project.video ? ' project-media-reel' : project.category === 'Branding' ? ' project-media-creative' : ''}`}>
                       <ProjectVisual project={project} />
-                      <span className="project-category">{project.video && <Play size={11} aria-hidden="true" />}{project.website ? 'Website' : project.video ? 'Reel' : project.category}</span>
+                      {(project.website || project.video) && (
+                        <span className="project-category">
+                          {project.video && <Play size={11} aria-hidden="true" />}{project.website ? 'Website' : 'Reel'}
+                        </span>
+                      )}
                     </div>
                     <div className="project-info">
                       <p>{project.client}</p>
