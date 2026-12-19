@@ -99,3 +99,37 @@ document.addEventListener('click',event=>{
     location.assign(a.pathname.replace(/\/?$/,'/')+a.search+a.hash);
   }
 },true);
+
+// Load the published snapshot after React has hydrated the static page.
+window.addEventListener('wm-ready',async()=>{
+  try{
+    const response=await fetch('/warrior-monk/content.json',{cache:'no-cache'});
+    if(!response.ok) return;
+    const data=await response.json();
+    window.wmPublished=data;
+    window.dispatchEvent(new Event('wma:cms-updated'));
+    function enrich(){
+      const target=document.querySelector('.prep');
+      if(target&&!target.dataset.contacts){
+        target.dataset.contacts='1';
+        const {email,whatsapp}=data.settings;
+        for(const [label,url] of [['Email',email?'mailto:'+email:''],['WhatsApp',whatsapp?'https://wa.me/'+whatsapp.replace(/\D/g,''):'']]){
+          if(!url)continue;
+          const a=document.createElement('a');
+          a.textContent=label;a.href=url;a.className='btn-outline-gold rounded-full px-5 py-2 inline-flex mt-4 mr-3';target.append(a);
+        }
+      }
+      const img=document.querySelector('#about img');
+      if(img&&data.homepage.portrait?.startsWith('https://')&&img.src!==data.homepage.portrait)img.src=data.homepage.portrait;
+      const article=data.blog.find(x=>location.pathname.endsWith('/'+x.slug+'/'));
+      const meta=article||(location.pathname==='/warrior-monk/'?data.homepage:null);
+      if(meta){
+        const title=article?(article.seoTitle||article.title):meta.seoTitle;
+        if(title&&document.title!==title)document.title=title;
+        const desc=document.querySelector('meta[name="description"]');
+        if(desc)desc.content=meta.seoDescription||meta.excerpt||'';
+      }
+    }
+    enrich();new MutationObserver(enrich).observe(document.body,{subtree:true,childList:true});
+  }catch{console.warn('Using bundled website content.')}
+},{once:true});

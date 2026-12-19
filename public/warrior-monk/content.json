@@ -1,0 +1,380 @@
+{
+  "homepage": {
+    "heroTitle": "Strategic Life Guidance Through Vedic Astrology",
+    "heroSubtitle": "Gain clarity in your career, marriage, business, finances and important life decisions through authentic, logical and confidential Vedic astrology consultations.",
+    "primaryCta": "Book Consultation",
+    "secondaryCta": "Explore Services",
+    "aboutTitle": "A discipline of clarity, not superstition.",
+    "aboutDescription": "Warrior Monk Astrology is a modern practice rooted in classical Vedic texts and refined for the ambitions of contemporary professionals. Every reading is analytical, confidential, and designed to help you make consequential decisions with conviction.",
+    "whyPoints": [
+      {
+        "title": "Authentic Vedic Knowledge",
+        "description": "Classical Parashari & Jaimini methodology."
+      },
+      {
+        "title": "Confidential Consultation",
+        "description": "Zero data sharing. Absolute privacy."
+      },
+      {
+        "title": "Logical Guidance",
+        "description": "Analytical reasoning, never fear-based."
+      },
+      {
+        "title": "Personalized Analysis",
+        "description": "Every chart is read in your unique context."
+      },
+      {
+        "title": "Global Clients",
+        "description": "Serving NRIs and executives worldwide."
+      }
+    ],
+    "howSteps": [
+      {
+        "title": "Book",
+        "description": "Select a consultation to preview the process."
+      },
+      {
+        "title": "Choose Slot",
+        "description": "Explore sample time slots in India Standard Time (IST)."
+      },
+      {
+        "title": "Booking preview",
+        "description": "No payment or reservation is made here."
+      },
+      {
+        "title": "Consultation",
+        "description": "1:1 conversation over video or in-person."
+      },
+      {
+        "title": "Report",
+        "description": "Receive your summary and next-step guidance."
+      }
+    ],
+    "footerText": "Strategic life guidance through authentic Vedic astrology — for those who make consequential decisions.",
+    "seoTitle": "Warrior Monk Astrology — Strategic Life Guidance Through Vedic Astrology",
+    "seoDescription": "Premium Vedic astrology consultations for professionals, entrepreneurs and executives. Clarity in career, marriage, business and finance.",
+    "portrait": ""
+  },
+  "services": [
+    {
+      "id": "basic",
+      "name": "Basic Consultation",
+      "shortDescription": "One key question, general guidance and a quick chart overview.",
+      "longDescription": "A focused 30-minute session for a single life question. Ideal for a first reading or when you need a fast, grounded second opinion.",
+      "price": 2999,
+      "priceLabel": "₹2,999",
+      "durationMin": 30,
+      "durationLabel": "30 Minutes",
+      "features": [
+        "General Guidance",
+        "One key life question",
+        "Quick chart overview"
+      ],
+      "category": "Consultation",
+      "icon": "Sparkles",
+      "featured": false,
+      "active": true,
+      "order": 1
+    },
+    {
+      "id": "detailed",
+      "name": "Detailed Consultation",
+      "shortDescription": "Career, marriage and finance analysis with a summary report.",
+      "longDescription": "A 60-minute deep-dive across your most consequential areas of life. Includes a written summary and prioritised guidance.",
+      "price": 7500,
+      "priceLabel": "₹7,500",
+      "durationMin": 60,
+      "durationLabel": "60 Minutes",
+      "features": [
+        "Career, Marriage, Finance",
+        "Summary Report",
+        "Priority scheduling"
+      ],
+      "category": "Consultation",
+      "icon": "Star",
+      "featured": true,
+      "active": true,
+      "order": 2
+    },
+    {
+      "id": "premium",
+      "name": "Premium Life Strategy",
+      "shortDescription": "Life timeline, remedies and 7-day WhatsApp follow-up.",
+      "longDescription": "A strategic 90-minute engagement covering dashas, transits and a bespoke timeline of key windows. Includes 7 days of follow-up support.",
+      "price": 15000,
+      "priceLabel": "₹15,000",
+      "durationMin": 90,
+      "durationLabel": "90 Minutes",
+      "features": [
+        "Life Timeline",
+        "Bespoke Remedies",
+        "7 Days WhatsApp Follow-up"
+      ],
+      "category": "Strategy",
+      "icon": "Brain",
+      "featured": false,
+      "active": true,
+      "order": 3
+    },
+    {
+      "id": "elite",
+      "name": "Elite Mentorship",
+      "shortDescription": "3-month advisory relationship for founders and executives.",
+      "longDescription": "Multiple sessions across three months with priority support and direct advisory access. Reserved for a small number of clients each quarter.",
+      "price": 45000,
+      "priceLabel": "₹45,000+",
+      "durationMin": 90,
+      "durationLabel": "3 Months",
+      "features": [
+        "Multiple Sessions",
+        "Priority Support",
+        "Direct advisory access"
+      ],
+      "category": "Mentorship",
+      "icon": "ShieldCheck",
+      "featured": false,
+      "active": true,
+      "order": 4
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t1",
+      "name": "Rohan M.",
+      "location": "Bengaluru, IN",
+      "rating": 5,
+      "text": "The most grounded astrological counsel I've received. Helped me time a critical fundraise with quiet confidence.",
+      "service": "Premium Life Strategy",
+      "avatar": "",
+      "featured": true,
+      "active": true,
+      "order": 1
+    },
+    {
+      "id": "t2",
+      "name": "Priya S.",
+      "location": "Mumbai, IN",
+      "rating": 5,
+      "text": "Sharp, discreet, and remarkably accurate. He treats astrology like a serious discipline — which it deserves.",
+      "service": "Detailed Consultation",
+      "avatar": "",
+      "featured": true,
+      "active": true,
+      "order": 2
+    },
+    {
+      "id": "t3",
+      "name": "Arjun K.",
+      "location": "Singapore",
+      "rating": 5,
+      "text": "Analytical, respectful of time, and always with actionable clarity. My go-to before major decisions.",
+      "service": "Elite Mentorship",
+      "avatar": "",
+      "featured": false,
+      "active": true,
+      "order": 3
+    },
+    {
+      "id": "t4",
+      "name": "Anaya R.",
+      "location": "Delhi, IN",
+      "rating": 5,
+      "text": "No dogma, no theatrics. Just precise reading and calm guidance.",
+      "service": "Detailed Consultation",
+      "avatar": "",
+      "featured": false,
+      "active": true,
+      "order": 4
+    },
+    {
+      "id": "t5",
+      "name": "Vikram T.",
+      "location": "London, UK",
+      "rating": 5,
+      "text": "A rare combination of intellectual rigour and quiet wisdom. Every reading has been useful in practice.",
+      "service": "Basic Consultation",
+      "avatar": "",
+      "featured": false,
+      "active": true,
+      "order": 5
+    }
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "question": "How is your practice different from typical astrologers?",
+      "answer": "Analytical, discreet, and strategy-oriented — designed for professionals who need clarity, not comfort. No fear tactics, no upselling.",
+      "category": "General",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "f2",
+      "question": "Is my consultation confidential?",
+      "answer": "Use sample details. The preview keeps them in this tab and does not send a booking request.",
+      "category": "Privacy",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "f3",
+      "question": "How do I book a consultation?",
+      "answer": "Choose Book Consultation to explore services and sample times in IST. This demo does not reserve appointments.",
+      "category": "Booking",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "f4",
+      "question": "What birth details do you need?",
+      "answer": "Accurate date of birth, exact time of birth, and place of birth. Precision matters; even a few minutes can shift the reading.",
+      "category": "Birth Details",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "f5",
+      "question": "What if I don't know my exact time of birth?",
+      "answer": "Check your birth record if possible. If the time is approximate, share the uncertainty with your astrologer. The ascendant and house placements may change.",
+      "category": "Birth Details",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "f6",
+      "question": "Do consultations happen online?",
+      "answer": "Yes. Most consultations are conducted over encrypted video. In-person is available in select cities by invitation.",
+      "category": "Online Sessions",
+      "order": 6,
+      "active": true
+    },
+    {
+      "id": "f7",
+      "question": "Which payment methods do you accept?",
+      "answer": "Use Demo Pay for a free simulated payment and PDF receipt. No bank details are required.",
+      "category": "Payment",
+      "order": 7,
+      "active": true
+    },
+    {
+      "id": "f8",
+      "question": "Do you offer refunds?",
+      "answer": "This demo takes no payments, so no refund is required.",
+      "category": "Payment",
+      "order": 8,
+      "active": true
+    },
+    {
+      "id": "f9",
+      "question": "Do you prescribe remedies?",
+      "answer": "Only when necessary — and always logical, non-commercial, and respectful of your beliefs. We do not sell gemstones or rituals.",
+      "category": "General",
+      "order": 9,
+      "active": true
+    },
+    {
+      "id": "f10",
+      "question": "Will my data be used for anything else?",
+      "answer": "The demo only uses details locally for review. Your theme preference is stored in your browser.",
+      "category": "Privacy",
+      "order": 10,
+      "active": true
+    }
+  ],
+  "blog": [
+    {
+      "id": "b1",
+      "title": "Timing your next professional leap with dasha analysis",
+      "slug": "timing-professional-leap-dasha",
+      "excerpt": "How planetary periods shape opportunities for senior professionals — and how to read them without superstition.",
+      "content": "Every professional inflection point sits inside a planetary window. Dashas describe the flavour of a period — its risk appetite, its likely rewards, its friction points.\n\nIn this piece we unpack how to read a Vimshottari dasha timeline strategically: not as prediction, but as context. When Jupiter runs the show, expansion is favoured. Saturn periods reward patience and structural work.\n\nThe mistake most professionals make is chasing opportunity in unfavourable windows. The discipline is knowing when to move, and when to compound quietly.",
+      "cover": "",
+      "category": "Career Astrology",
+      "tags": [
+        "dasha",
+        "career",
+        "timing"
+      ],
+      "author": "Ācharya · Warrior Monk",
+      "status": "published",
+      "featured": true,
+      "seoTitle": "Career Timing with Vedic Dasha Analysis",
+      "seoDescription": "A grounded look at how planetary periods shape professional decisions for senior leaders.",
+      "createdAt": "2026-12-19T19:07:28.980Z",
+      "updatedAt": "2026-12-19T19:07:28.980Z"
+    },
+    {
+      "id": "b2",
+      "title": "Compatibility beyond gunas: a modern framework for marriage",
+      "slug": "compatibility-beyond-gunas",
+      "excerpt": "A deeper reading of synastry for conscious partnerships — where classical rules meet lived reality.",
+      "content": "Ashtakoot guna matching is a starting point, not a verdict. Modern partnerships need a fuller synastry — including 7th house dynamics, Venus and Mars states, and the interplay of both charts' dashas.\n\nThis article outlines a five-layer framework we use in Marriage consultations: personality fit, communication rhythm, emotional attunement, financial temperament and long-term shared purpose.\n\nThe goal isn't a pass/fail score. It's a clear-eyed map of where the partnership will flow easily, and where it will need intention.",
+      "cover": "",
+      "category": "Marriage Astrology",
+      "tags": [
+        "marriage",
+        "compatibility",
+        "synastry"
+      ],
+      "author": "Ācharya · Warrior Monk",
+      "status": "published",
+      "featured": false,
+      "seoTitle": "Marriage Compatibility Beyond Gunas — Vedic Astrology",
+      "seoDescription": "A modern, multi-layer synastry framework for conscious partnerships.",
+      "createdAt": "2026-12-19T19:07:28.980Z",
+      "updatedAt": "2026-12-19T19:07:28.980Z"
+    },
+    {
+      "id": "b3",
+      "title": "Muhurta: the discipline of choosing the right moment",
+      "slug": "muhurta-choosing-the-right-moment",
+      "excerpt": "Auspicious timing for launches, deals and expansions — without the theatre.",
+      "content": "Muhurta is one of the most practical branches of Vedic astrology. It answers a specific question: when should this action begin?\n\nFor founders and executives, well-chosen muhurtas can add tailwind to product launches, contract signings, fund closes and travel. The choice is not about superstition — it's about aligning with prevailing planetary weather.\n\nThis piece explains how we shortlist, refine and lock a muhurta window for high-stakes commercial decisions.",
+      "cover": "",
+      "category": "Business Astrology",
+      "tags": [
+        "muhurta",
+        "business",
+        "timing"
+      ],
+      "author": "Ācharya · Warrior Monk",
+      "status": "published",
+      "featured": false,
+      "seoTitle": "Muhurta for Business — Vedic Timing Guide",
+      "seoDescription": "How to pick auspicious moments for launches, deals and expansions.",
+      "createdAt": "2026-12-19T19:07:28.980Z",
+      "updatedAt": "2026-12-19T19:07:28.980Z"
+    },
+    {
+      "id": "b4",
+      "title": "Wealth yogas that actually matter",
+      "slug": "wealth-yogas-that-matter",
+      "excerpt": "Distinguishing textbook combinations from lived reality in financial astrology.",
+      "content": "There are hundreds of classical wealth yogas. Very few show up meaningfully in real charts, and fewer still translate to actual outcomes.\n\nWe look at the handful of dhana yogas — like Chandra-Mangal, Lakshmi and specific 2nd/11th house configurations — that we've seen genuinely correlate with financial capacity in modern clients.\n\nThe takeaway: yogas describe potential. Discipline, timing and choices convert them into results.",
+      "cover": "",
+      "category": "Finance Astrology",
+      "tags": [
+        "wealth",
+        "yoga",
+        "finance"
+      ],
+      "author": "Ācharya · Warrior Monk",
+      "status": "published",
+      "featured": false,
+      "seoTitle": "Wealth Yogas in Vedic Astrology — What Actually Matters",
+      "seoDescription": "The financial combinations that meaningfully show up in real charts.",
+      "createdAt": "2026-12-19T19:07:28.980Z",
+      "updatedAt": "2026-12-19T19:07:28.980Z"
+    }
+  ],
+  "settings": {
+    "hours": "Mon–Sat · 10:00 AM – 7:00 PM IST",
+    "address": "By appointment · New Delhi · Mumbai",
+    "email": "",
+    "whatsapp": ""
+  },
+  "schedule": {
+    "slots": "10:00, 11:00, 12:00, 15:00, 16:00, 17:00, 19:00",
+    "blocked": ""
+  }
+}

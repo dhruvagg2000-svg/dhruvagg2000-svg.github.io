@@ -21,3 +21,16 @@ if (process.env.PAGES_SITE_URL) {
 }
 
 await writeFile(index, page)
+
+// Provide direct GitHub Pages URLs for journal entries created in the owner panel.
+const warrior = new URL('../dist/warrior-monk/', import.meta.url)
+const { mkdir, copyFile } = await import('node:fs/promises')
+const snapshot = JSON.parse(await readFile(new URL('content.json', warrior), 'utf8'))
+for (const {slug} of snapshot.blog) {
+  if (!/^[a-z0-9-]+$/.test(slug)) throw new Error('Invalid journal slug')
+  const folder = new URL('blog/'+slug+'/', warrior)
+  await mkdir(folder,{recursive:true})
+  await copyFile(new URL('blog/index.html',warrior),new URL('index.html',folder),1).catch(error=>{
+    if(error.code!=='EEXIST') throw error
+  })
+}
