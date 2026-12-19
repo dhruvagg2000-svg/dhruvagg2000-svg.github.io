@@ -83,7 +83,6 @@ const projectSections = [
   { id: 'websites', title: 'Websites', items: projects.filter(project => project.website) },
   { id: 'creatives', title: 'Creatives', items: projects.filter(project => project.category === 'Branding') },
   { id: 'motion', title: 'Motion & video', items: projects.filter(project => project.category === 'Motion') },
-  { id: 'other-projects', title: 'Other projects', items: projects.filter(project => project.category === 'Web & tech' && !project.website) },
 ]
 
 export function Projects() {
@@ -104,13 +103,13 @@ export function Projects() {
         {projectSections.map(({ id, title, items }) => (
           <section className="project-group" id={id} aria-labelledby={`${id}-title`} key={id}>
             <h3 id={`${id}-title`}>{title}</h3>
-            <div className="project-grid">
+            <div className={id === 'motion' ? 'project-grid project-reel-grid' : 'project-grid'}>
               {items.map(project => (
                 <Reveal className="project-reveal" key={project.id}>
                   <article className="project-card">
-                    <div className={`project-media media-${project.id}`}>
+                    <div className={`project-media media-${project.id}${project.video ? ' project-media-reel' : ''}`}>
                       <ProjectVisual project={project} />
-                      <span className="project-category">{project.video && <Play size={11} aria-hidden="true" />}{project.website ? 'Website' : project.category}</span>
+                      <span className="project-category">{project.video && <Play size={11} aria-hidden="true" />}{project.website ? 'Website' : project.video ? 'Reel' : project.category}</span>
                     </div>
                     <div className="project-info">
                       <p>{project.client}</p>
