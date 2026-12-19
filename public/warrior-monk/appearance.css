@@ -42,3 +42,10 @@ body:has([role=dialog][aria-modal=true]){overflow:hidden}
 html[data-light] #testimonials button[aria-pressed=false]{background:#a89472}
 #testimonials button[aria-pressed]{position:relative}
 #testimonials button[aria-pressed]::after{position:absolute;content:"";inset:-10px -4px}
+[role=dialog] form {display:block!important}
+[role=dialog] {overflow-wrap:anywhere}
+[role=dialog] :is(input,textarea,select){min-width:0;font-size:16px;color:var(--foreground);background-color:var(--card);border-color:var(--input)}
+.demo-receipt dl {margin:20px 0}
+.demo-receipt dl div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--border);padding:10px 0;font-size:14px}
+.demo-receipt dt{color:var(--muted-foreground)}
+.demo-receipt dd{text-align:right}

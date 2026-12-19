@@ -17,7 +17,7 @@
   }
   apply();
   const policies = {
-    Privacy:'This preview does not collect birth details or submit bookings. The theme preference is saved in this browser. GitHub Pages serves these pages and Google Fonts provides typefaces. Those services may process request information such as your IP address.',
+    Privacy:'Details are processed locally and cleared on closing the preview. A downloaded receipt includes the name, service and sample slot. The theme preference is saved in this browser. GitHub Pages serves these pages and Google Fonts provides typefaces. Those services may process request information such as your IP address.',
     Terms:'This is a demonstration. Prices, testimonials and time slots are illustrative. Astrology offers a traditional perspective for reflection. It cannot guarantee outcomes or replace qualified medical, legal or financial advice.',
     'Refund Policy':'No payments are accepted and no appointments are confirmed on this demo. There are no transactions to refund.'
   };
