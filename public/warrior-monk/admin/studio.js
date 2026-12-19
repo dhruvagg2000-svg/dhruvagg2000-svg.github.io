@@ -58,6 +58,11 @@ $('#auth').onsubmit=async e=>{
   touch();$('#login').hidden=true;$('#app').hidden=false
   status.textContent='Owner · @'+user.login
   for(const key of Object.keys(sections))button($('nav'),key,()=>show(key))
+  const menu=node($('aside'),'select')
+  menu.id='sections'
+  menu.setAttribute('aria-label','Studio section')
+  for(const name of Object.keys(sections))node(menu,'option',name)
+  menu.onchange=()=>show(menu.value)
   show('Overview')
  }catch(err){token='';$('#error').textContent=err.message}
  finally{b.disabled=false}
@@ -86,6 +91,7 @@ function field(parent,obj,key){
 }
 function show(key,open=-1){
  tab=key
+ $('#sections').value=key
  for(const b of $('nav').children)b.classList.toggle('active',b.textContent===key)
  screen.replaceChildren()
  window.scrollTo(0,0)
