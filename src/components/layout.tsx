@@ -10,7 +10,7 @@ export function Brand() {
   return (
     <a className="brand" href="#home" aria-label="Dhruv Aggarwal, home">
       <img className="brand-mark" src={publicAsset('media/da-monogram.png?v=gold')} width="44" height="34" alt="" />
-      <span>Dhruv<span className="brand-second"> Aggarwal</span><span className="accent">.</span></span>
+      <span>Dhruv<span className="brand-second"> Aggarwal</span></span>
     </a>
   )
 }
@@ -133,7 +133,7 @@ export function Hero() {
         <div className="hero-grid">
           <div className="hero-content">
             <div className="hero-role"><span className="status-dot" />{profile.role}</div>
-            <h1 id="hero-title"><span className="name-word">Dhruv</span><br /><span className="name-word">Aggarwal<span className="accent">.</span></span></h1>
+            <h1 id="hero-title"><span className="name-word">Dhruv</span><br /><span className="name-word">Aggarwal</span></h1>
             <Tagline />
             <p className="hero-intro">I design brand identities and motion campaigns, then bring that same visual craft to the web. My work spans generative artwork, online courses, and digital storefronts.</p>
             <div className="hero-actions flex flex-wrap">
