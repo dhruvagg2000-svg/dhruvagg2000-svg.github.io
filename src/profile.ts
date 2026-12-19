@@ -217,18 +217,6 @@ export const projects: Project[] = [
     links: [{ label: 'Watch original on Drive', href: 'https://drive.google.com/file/d/1YENImS4rIFbYb0Z3PFolj2hYTI33XxFL/view' }],
   },
   {
-    id: 'divine-prints', client: 'Divine Prints', title: 'From design to delivery', category: 'Branding',
-    summary: 'Social-first visuals highlighting the care that goes into print production.',
-    tools: ['Social strategy', 'Graphic design', 'Video content'],
-    image: publicAsset('media/divine-prints.webp'), imageAlt: 'Divine Prints social creative titled Every Detail Matters',
-    gallery: [{ src: publicAsset('media/divine-detail.webp'), alt: 'An alternate Divine Prints campaign creative showcasing printed packaging and stationery' }],
-    details: [
-      { label: 'Objective', text: 'Communicate the print company’s services and attention to detail through its social channels.' },
-      { label: 'Contribution', text: 'Managed social media growth and created graphics and videos. The featured artwork uses close-up print and packaging imagery to show the quality of the finished work.' },
-      { label: 'Outcome', text: 'Produced a set of graphics and videos for the brand’s social channels.' },
-    ],
-  },
-  {
     id: 'video-book', client: 'Digital video book', title: 'The pandemic in chapters', category: 'Motion',
     summary: 'A coronavirus pandemic video book combining chapter-based storytelling and visual design.',
     tools: ['Visual storytelling', 'Video', 'Editorial design'],
