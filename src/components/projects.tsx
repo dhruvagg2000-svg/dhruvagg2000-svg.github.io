@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
-import { ArrowRight, ArrowUpRight, Play, X } from 'lucide-react'
-import { motion } from 'framer-motion'
-import { categories, profile, projects, type Project } from '../profile'
+import { ArrowUpRight, Play, X } from 'lucide-react'
+import { profile, projects, type Project } from '../profile'
 import { ExternalLink, Reveal, SectionHeading } from './layout'
 
 function ProjectVisual({ project }: { project: Project }) {
@@ -80,55 +79,55 @@ function ProjectDialog({ project, close }: { project: Project | null; close: () 
   )
 }
 
+const projectSections = [
+  { id: 'websites', title: 'Websites', items: projects.filter(project => project.website) },
+  { id: 'creatives', title: 'Creatives', items: projects.filter(project => project.category === 'Branding') },
+  { id: 'motion', title: 'Motion & video', items: projects.filter(project => project.category === 'Motion') },
+  { id: 'other-projects', title: 'Other projects', items: projects.filter(project => project.category === 'Web & tech' && !project.website) },
+]
+
 export function Projects() {
-  const [category, setCategory] = useState<(typeof categories)[number]>('All work')
   const [selected, setSelected] = useState<Project | null>(null)
-  const [expanded, setExpanded] = useState(false)
-  const filtered = projects.filter(project => category === 'All work' || category === project.category)
-  const visible = category === 'All work' && !expanded ? filtered.slice(0, 6) : filtered
 
   return (
     <section className="section work-section" id="work" aria-labelledby="work-title">
       <div className="shell">
         <SectionHeading id="work-title" eyebrow="Portfolio" title="Selected" accent="work.">
-          <p>Brand campaigns, visual storytelling, and digital projects.</p>
+          <p>Websites, brand campaigns, and motion design.</p>
         </SectionHeading>
         <div className="work-controls">
-          <div className="filters" role="group" aria-label="Filter projects">
-            {categories.map(item => (
-              <button type="button" key={item} className="filter" aria-pressed={category === item} onClick={() => setCategory(item)}>{item}</button>
-            ))}
-          </div>
+          <nav className="filters work-jumps" aria-label="Portfolio sections">
+            {projectSections.map(({ id, title }) => <a className="filter" href={`#${id}`} key={id}>{title}</a>)}
+          </nav>
           <ExternalLink href={profile.work} className="text-link work-archive">Full portfolio <ArrowUpRight size={16} /></ExternalLink>
         </div>
-        <p className="sr-only" role="status">{visible.length} projects shown</p>
-        <motion.div className="project-grid" id="project-grid" layout>
-          {visible.map(project => (
-            <Reveal className="project-reveal" key={project.id}>
-              <article className="project-card">
-                <div className={`project-media media-${project.id}`}>
-                  <ProjectVisual project={project} />
-                  <span className="project-category">{project.video && <Play size={11} aria-hidden="true" />}{project.category}</span>
-                </div>
-                <div className="project-info">
-                  <p>{project.client}</p>
-                  <h3>
-                    <button type="button" onClick={() => setSelected(project)} className="project-open" aria-haspopup="dialog">
-                      <span>{project.title}</span><span className="project-arrow"><ArrowUpRight size={19} /></span>
-                    </button>
-                  </h3>
-                  <p className="project-description">{project.summary}</p>
-                  {project.website && <ExternalLink href={project.website} className="live-site-link text-link" label={'Visit ' + project.title + ' website'}>Visit website <ArrowUpRight size={15} /></ExternalLink>}
-                </div>
-              </article>
-            </Reveal>
-          ))}
-        </motion.div>
-        {category === 'All work' && (
-          <button className="button secondary more-projects" type="button" aria-controls="project-grid" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>
-            {expanded ? 'Show featured projects' : 'View more projects'} <ArrowRight size={17} />
-          </button>
-        )}
+        {projectSections.map(({ id, title, items }) => (
+          <section className="project-group" id={id} aria-labelledby={`${id}-title`} key={id}>
+            <h3 id={`${id}-title`}>{title}</h3>
+            <div className="project-grid">
+              {items.map(project => (
+                <Reveal className="project-reveal" key={project.id}>
+                  <article className="project-card">
+                    <div className={`project-media media-${project.id}`}>
+                      <ProjectVisual project={project} />
+                      <span className="project-category">{project.video && <Play size={11} aria-hidden="true" />}{project.website ? 'Website' : project.category}</span>
+                    </div>
+                    <div className="project-info">
+                      <p>{project.client}</p>
+                      <h4>
+                        <button type="button" onClick={() => setSelected(project)} className="project-open" aria-haspopup="dialog">
+                          <span>{project.title}</span><span className="project-arrow"><ArrowUpRight size={19} /></span>
+                        </button>
+                      </h4>
+                      <p className="project-description">{project.summary}</p>
+                      {project.website && <ExternalLink href={project.website} className="live-site-link text-link" label={'Visit ' + project.title + ' website'}>Visit website <ArrowUpRight size={15} /></ExternalLink>}
+                    </div>
+                  </article>
+                </Reveal>
+              ))}
+            </div>
+          </section>
+        ))}
       </div>
       <ProjectDialog project={selected} close={() => setSelected(null)} />
     </section>

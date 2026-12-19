@@ -102,8 +102,7 @@ export const certifications = [
   { title: 'Web Development', place: 'Apna' },
 ]
 
-export const categories = ['All work', 'Branding', 'Motion', 'Web & tech'] as const
-export type Category = Exclude<(typeof categories)[number], 'All work'>
+type Category = 'Branding' | 'Motion' | 'Web & tech'
 export type Project = {
   id: string
   client: string
@@ -121,6 +120,16 @@ export type Project = {
 }
 
 export const projects: Project[] = [
+  {
+    id: 'bharti-hindi', client: 'India Shelter Finance', title: 'Bharti Hindi Campaign', category: 'Branding',
+    summary: 'Hindi home-loan campaign artwork featuring Bharti, the brand character.',
+    tools: ['Campaign design', 'Hindi creative'],
+    image: publicAsset('media/india-shelter-bharti.webp'),
+    imageAlt: 'India Shelter Hindi home-loan creative with Bharti holding a phone next to a shopkeeper',
+    details: [
+      { label: 'Creative direction', text: 'The layout pairs Bharti and a shopkeeper with a large Hindi headline and icons that explain the campaign message.' },
+    ],
+  },
   {
     id: 'india-shelter', client: 'India Shelter Finance', title: 'Campaign design at scale', category: 'Branding',
     summary: 'Brand, social, and motion creative for a housing finance company.',
