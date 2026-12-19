@@ -43,6 +43,7 @@ export const roles = [
   },
   {
     company: 'Apple Hospital',
+    logo: publicAsset('media/company-logos/apple-hospital.webp'),
     title: 'Product & Digital Growth Manager',
     period: 'Nov 2024 – Apr 2025',
     location: 'Gurugram, India',
