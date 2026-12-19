@@ -90,9 +90,9 @@ export const skills = [
 ] as const
 
 export const education = [
-  { title: 'B.Tech, Electronics & Communication Engineering', place: 'Guru Jambheshwar University of Science & Technology, Hisar', period: '2021 – 2025', result: 'CGPA 7' },
-  { title: 'Class XII, CBSE · PCM & Computer Science', place: 'White Leaf Public School, Dwarka, Delhi', period: '2019 – 2021', result: '80%' },
-  { title: 'Class X, CBSE', place: 'K.L. Arya D.A.V. Public School, Hisar', period: '2018 – 2019', result: '80%' },
+  { title: 'B.Tech, Electronics & Communication Engineering', place: 'Guru Jambheshwar University of Science & Technology, Hisar', period: '2021 – 2025' },
+  { title: 'Class XII, CBSE · PCM & Computer Science', place: 'White Leaf Public School, Dwarka, Delhi', period: '2019 – 2021' },
+  { title: 'Class X, CBSE', place: 'K.L. Arya D.A.V. Public School, Hisar', period: '2018 – 2019' },
 ]
 
 export const certifications = [
@@ -112,6 +112,7 @@ export type Project = {
   summary: string
   tools: string[]
   website?: string
+  video?: string
   image: string
   imageAlt: string
   gallery?: { src: string; alt: string }[]
@@ -125,7 +126,11 @@ export const projects: Project[] = [
     summary: 'Brand, social, and motion creative for a housing finance company.',
     tools: ['Campaign design', 'Social creative', 'After Effects'],
     image: publicAsset('media/india-campaign.webp'), imageAlt: 'India Shelter 30 by 30 campaign artwork',
-    gallery: [{ src: publicAsset('media/india-home.webp'), alt: 'India Shelter home loan campaign creative featuring a family' }],
+    gallery: [
+      { src: publicAsset('media/india-home.webp'), alt: 'India Shelter home loan campaign creative featuring a family' },
+      { src: publicAsset('media/india-shelter-navratri.webp'), alt: 'India Shelter Navratri greeting with Durga and a flowing red drape' },
+      { src: publicAsset('media/india-shelter-ram-navami.webp'), alt: 'India Shelter Ram Navami greeting with an archer silhouette' },
+    ],
     links: [{ label: 'Watch a campaign motion sample', href: 'https://drive.google.com/file/d/1BQwYRbqtKJVSjZcwW4hzPk5QEkiagBfm/view' }],
     details: [
       { label: 'Objective', text: 'Support branding and digital marketing campaigns across banners, social media, and video.' },
@@ -154,6 +159,53 @@ export const projects: Project[] = [
       { label: 'Contribution', text: 'Worked on the website for the pandemic video book as part of my role at Apple Hospital.' },
       { label: 'Visitor experience', text: 'The site introduces the digital edition and gives readers a route to the trailer, reviews, FAQs, and purchase options.' },
     ],
+  },
+  {
+    id: 'warrior-monk', client: 'Website demo', title: 'Warrior Monk Astrology', category: 'Web & tech',
+    summary: 'A Vedic astrology website demo with consultation services, a journal, and a booking preview.',
+    tools: ['Responsive design', 'React', 'GitHub Pages'],
+    website: 'https://dhruvagg2000-svg.github.io/warrior-monk/',
+    image: publicAsset('media/warrior-monk.webp'), imageAlt: 'Warrior Monk Astrology homepage with a gold zodiac wheel',
+    details: [
+      { label: 'Website', text: 'Visitors can explore the practice, browse consultation topics, and read journal articles.' },
+      { label: 'Interface', text: 'The demo includes dark and ivory themes and a consultation flow for previewing the experience.' },
+    ],
+  },
+  {
+    id: 'mobilegoo-promotions', client: 'MobileGoo', title: 'Refurbished phone promotions', category: 'Branding',
+    summary: 'Product spotlights and sale banners for refurbished phones.',
+    tools: ['Social creative', 'Product promotion', 'Banner design'],
+    image: publicAsset('media/mobilegoo-offers.webp'), imageAlt: 'Blue MobileGoo Special Offers creative featuring refurbished phones',
+    gallery: [
+      { src: publicAsset('media/mobilegoo-vivo.webp'), alt: 'MobileGoo Vivo V23 Pro product promotion' },
+      { src: publicAsset('media/mobilegoo-bulk.webp'), alt: 'MobileGoo Bulk Deals banner featuring refurbished phones' },
+    ],
+    details: [
+      { label: 'Creative direction', text: 'Product photography anchors the layouts. The graphics give the model, price, and offer their own space.' },
+      { label: 'Formats', text: 'The selection includes a square sale graphic, a product spotlight, and a wide banner.' },
+    ],
+  },
+  {
+    id: 'kr-jewels', client: 'KR Jewels by Ridham', title: 'KR Jewels brand reveal', category: 'Motion',
+    summary: 'Gold particles and a spotlight transition into the jewellery brand’s monogram.',
+    tools: ['Motion design', 'Brand reveal'],
+    image: publicAsset('media/kr-jewels-reveal.webp'), imageAlt: 'KR Jewels by Ridham monogram at the end of the video',
+    video: publicAsset('media/kr-jewels-reveal.mp4'),
+    details: [
+      { label: 'Sequence', text: 'A field of gold particles builds to the title, then clears to reveal the KR Jewels by Ridham mark.' },
+    ],
+    links: [{ label: 'Watch original on Drive', href: 'https://drive.google.com/file/d/1UZGkJBAO2BYgOgiKwnCI_a8ie3obY-fQ/view' }],
+  },
+  {
+    id: 'spectra-genie', client: 'Spectra Genie', title: 'Spectra Genie motion opener', category: 'Motion',
+    summary: 'An animated grid of event photographs resolves into the Spectra Genie logo.',
+    tools: ['Motion design', 'Photo montage', 'Brand reveal'],
+    image: publicAsset('media/spectra-genie-opener.webp'), imageAlt: 'An animated collage of Spectra Genie event photographs',
+    video: publicAsset('media/spectra-genie-opener.mp4'),
+    details: [
+      { label: 'Sequence', text: 'Tiled event photography moves in and out of frame before the Spectra Genie identity comes into focus.' },
+    ],
+    links: [{ label: 'Watch original on Drive', href: 'https://drive.google.com/file/d/1YENImS4rIFbYb0Z3PFolj2hYTI33XxFL/view' }],
   },
   {
     id: 'divine-prints', client: 'Divine Prints', title: 'From design to delivery', category: 'Branding',

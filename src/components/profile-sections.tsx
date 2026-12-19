@@ -93,7 +93,7 @@ export function Education() {
           <Reveal className="credential-card">
             <h3><GraduationCap size={22} strokeWidth={1.65} /> Education</h3>
             <ul>
-              {education.map(item => <li key={item.title}><strong>{item.title}</strong><p>{item.place}</p><small>{item.period} <span>·</span> {item.result}</small></li>)}
+              {education.map(item => <li key={item.title}><strong>{item.title}</strong><p>{item.place}</p><small>{item.period}</small></li>)}
             </ul>
           </Reveal>
           <Reveal className="credential-card">

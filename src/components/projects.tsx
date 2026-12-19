@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { ArrowRight, ArrowUpRight, X } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Play, X } from 'lucide-react'
 import { motion } from 'framer-motion'
 import { categories, profile, projects, type Project } from '../profile'
 import { ExternalLink, Reveal, SectionHeading } from './layout'
@@ -53,7 +53,11 @@ function ProjectDialog({ project, close }: { project: Project | null; close: () 
       {project && (
         <article className="dialog-content">
           <button className="icon-button dialog-close" aria-label="Close project details" onClick={dismiss}><X size={21} /></button>
-          <div className={`dialog-image media-${project.id}`}><ProjectVisual project={project} /></div>
+          {project.video ? (
+            <video className="project-video" src={project.video} poster={project.image} controls playsInline preload="none" aria-label={project.title} />
+          ) : (
+            <div className={`dialog-image media-${project.id}`}><ProjectVisual project={project} /></div>
+          )}
           <div className="dialog-body">
             <p className="eyebrow"><span />{project.client}</p>
             <h2 id="project-title">{project.title}</h2>
@@ -81,7 +85,7 @@ export function Projects() {
   const [selected, setSelected] = useState<Project | null>(null)
   const [expanded, setExpanded] = useState(false)
   const filtered = projects.filter(project => category === 'All work' || category === project.category)
-  const visible = category === 'All work' && !expanded ? filtered.slice(0, 3) : filtered
+  const visible = category === 'All work' && !expanded ? filtered.slice(0, 6) : filtered
 
   return (
     <section className="section work-section" id="work" aria-labelledby="work-title">
@@ -104,7 +108,7 @@ export function Projects() {
               <article className="project-card">
                 <div className={`project-media media-${project.id}`}>
                   <ProjectVisual project={project} />
-                  <span className="project-category">{project.category}</span>
+                  <span className="project-category">{project.video && <Play size={11} aria-hidden="true" />}{project.category}</span>
                 </div>
                 <div className="project-info">
                   <p>{project.client}</p>
