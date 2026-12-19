@@ -68,6 +68,14 @@ function ProjectDialog({ project, close }: { project: Project | null; close: () 
               ))}
             </dl>
             {project.gallery?.map(image => <img key={image.src} className="detail-gallery" src={image.src} alt={image.alt} loading="lazy" />)}
+            {project.adminScreenshot && (
+              <figure className="admin-screenshot">
+                <figcaption>Admin screenshot</figcaption>
+                <ExternalLink href={project.adminScreenshot.src} label={`Open full-size admin screenshot for ${project.title}`}>
+                  <img src={project.adminScreenshot.src} alt={project.adminScreenshot.alt} width={1902} height={909} loading="lazy" decoding="async" />
+                </ExternalLink>
+              </figure>
+            )}
             {project.website && <ExternalLink href={project.website} className="button primary">Visit live website <ArrowUpRight size={16} /></ExternalLink>}
             {project.links?.map(link => (
               <ExternalLink key={link.href} href={link.href} className="button secondary">{link.label} <ArrowUpRight size={16} /></ExternalLink>
@@ -123,7 +131,14 @@ export function Projects() {
                         </button>
                       </h4>
                       <p className="project-description">{project.summary}</p>
-                      {project.website && <ExternalLink href={project.website} className="live-site-link text-link" label={'Visit ' + project.title + ' website'}>Visit website <ArrowUpRight size={15} /></ExternalLink>}
+                      {project.website && (
+                        <div className="project-site-links">
+                          <ExternalLink href={project.website} className="live-site-link text-link" label={`Visit ${project.title} website`}>Visit website <ArrowUpRight size={15} /></ExternalLink>
+                          {project.adminScreenshot && (
+                            <ExternalLink href={project.adminScreenshot.src} className="live-site-link text-link" label={`Admin screenshot for ${project.title}`}>Admin screenshot <ArrowUpRight size={15} /></ExternalLink>
+                          )}
+                        </div>
+                      )}
                     </div>
                   </article>
                 </Reveal>

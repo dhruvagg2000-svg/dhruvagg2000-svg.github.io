@@ -237,6 +237,10 @@ img { display: block; max-width: 100%; }
 .project-details dt { color: var(--accent); font-weight: 800; }
 .project-details dd { margin: 4px 0 0; color: var(--muted); }
 .detail-gallery { width: 100%; height: auto; border-radius: 10px; margin-bottom: 18px; }
+.admin-screenshot { margin-bottom: 18px; }
+.admin-screenshot figcaption { margin-bottom: 8px; color: var(--accent); font-weight: 800; }
+.admin-screenshot a { display: block; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.admin-screenshot img { display: block; width: 100%; height: auto; }
 .dialog-body .button + .button { margin-left: 8px; }
 
 .about-section, .education-section { background: var(--surface); }
@@ -411,7 +415,8 @@ img { display: block; max-width: 100%; }
 .contact-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; }
 .whatsapp-button { display: grid; place-items: center; width: 49px; height: 49px; border-radius: 5px; color: var(--accent); background: var(--surface-raised); border: 1px solid var(--line-strong); }
 .whatsapp-button:hover { border-color: var(--accent); background: var(--accent-wash); }
-.live-site-link { position: relative; z-index: 1; margin-top: 12px; min-height: 30px; color: var(--accent); }
+.project-site-links { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 12px; }
+.live-site-link { position: relative; z-index: 1; min-height: 30px; color: var(--accent); }
 .site-stage { width: 100%; height: 100%; display: grid; place-items: center; perspective: 750px; background: radial-gradient(ellipse at 62% 14%, #8f7d61, #484137 72%, #282521); }
 .media-bookstore .site-stage { background: radial-gradient(ellipse at 40% 5%, #ad967a, #584a3d 64%, #2d2924); }
 .site-screen { width: 83%; overflow: hidden; aspect-ratio: 1.68; border: 1px solid #71634e; border-radius: 6px; background: #f4efe7; box-shadow: 2px 4px 0 #3c352b, 8px 12px 18px #1118; transform: rotateY(-10deg) rotateX(6deg) rotateZ(-3deg); }

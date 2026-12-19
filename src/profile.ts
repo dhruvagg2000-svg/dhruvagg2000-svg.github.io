@@ -118,6 +118,7 @@ export type Project = {
   video?: string
   image: string
   imageAlt: string
+  adminScreenshot?: { src: string; alt: string }
   gallery?: { src: string; alt: string }[]
   details: { label: string; text: string }[]
   links?: { label: string; href: string }[]
@@ -188,6 +189,10 @@ export const projects: Project[] = [
     tools: ['Lovable', 'ChatGPT', 'Bunny Stream', 'Cloudflare', 'Supabase', 'GitHub'],
     website: 'https://www.neetmedicalreform.com/',
     image: publicAsset('media/neet.webp'), imageAlt: 'Beyond NEET website home page',
+    adminScreenshot: {
+      src: publicAsset('media/admin-screenshots/beyond-neet.webp'),
+      alt: 'Beyond NEET admin dashboard with course, chapters, video, and access management',
+    },
     details: [
       { label: 'Contribution', text: 'Worked on the course website as part of my product and digital growth role at Apple Hospital.' },
       { label: 'Visitor experience', text: 'Readers can explore the book, find the author and language information, and access the video course.' },
@@ -199,6 +204,10 @@ export const projects: Project[] = [
     tools: ['React', 'AWS', 'Digital publishing'],
     website: 'https://thefirstwrongturnofcoronapandemic.com/',
     image: publicAsset('media/first-turn.webp'), imageAlt: 'The First Wrong Turn website with its digital book cover and trailer link',
+    adminScreenshot: {
+      src: publicAsset('media/admin-screenshots/first-wrong-turn.webp'),
+      alt: 'The First Wrong Turn admin dashboard with publishing, orders, and video chapter controls',
+    },
     details: [
       { label: 'Contribution', text: 'Worked on the website for the pandemic video book as part of my role at Apple Hospital.' },
       { label: 'Visitor experience', text: 'The site introduces the digital edition and gives readers a route to the trailer, reviews, FAQs, and purchase options.' },
@@ -210,6 +219,10 @@ export const projects: Project[] = [
     tools: ['Responsive design', 'React', 'GitHub Pages'],
     website: 'https://dhruvagg2000-svg.github.io/warrior-monk/',
     image: publicAsset('media/warrior-monk.webp'), imageAlt: 'Warrior Monk Astrology homepage with a gold zodiac wheel',
+    adminScreenshot: {
+      src: publicAsset('media/admin-screenshots/warrior-monk.webp'),
+      alt: 'Warrior Monk Owner Studio with homepage, services, journal, and availability controls',
+    },
     details: [
       { label: 'Website', text: 'Visitors can explore the practice, browse consultation topics, and read journal articles.' },
       { label: 'Interface', text: 'The demo includes dark and ivory themes and a consultation flow for previewing the experience.' },
