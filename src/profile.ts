@@ -30,6 +30,7 @@ export const disciplines = [
 export const roles = [
   {
     company: 'India Shelter Finance Corporation',
+    logo: publicAsset('media/company-logos/india-shelter.webp'),
     title: 'Deputy Manager of Marketing',
     period: 'May 2025 – Present',
     location: 'Gurugram, India',
@@ -52,6 +53,7 @@ export const roles = [
   },
   {
     company: 'Refurbzoo & Mobilegoo',
+    logo: publicAsset('media/company-logos/mobilegoo.webp'),
     title: 'Graphic Design',
     period: 'Oct 2023 – Oct 2024',
     location: 'Dubai, UAE & Haryana, India',
@@ -62,6 +64,7 @@ export const roles = [
   },
   {
     company: 'SpectraGenie',
+    logo: publicAsset('media/company-logos/spectragenie.webp'),
     title: 'Creative Head',
     period: 'Jul 2019 – Oct 2023',
     location: 'Delhi, India',
@@ -73,11 +76,12 @@ export const roles = [
   },
   {
     company: 'Divine Prints',
+    logo: publicAsset('media/company-logos/divine-prints.webp'),
     title: 'Digital Growth Manager',
     location: 'Gurugram, India',
     highlights: ['Managed social media growth and designed digital graphics and videos.'],
   },
-] satisfies Array<{ company: string; title: string; period?: string; location: string; highlights: string[] }>
+] satisfies Array<{ company: string; logo?: string; title: string; period?: string; location: string; highlights: string[] }>
 
 export const skills = [
   { icon: 'pen', title: 'Visual Design', kind: 'Technical', description: 'Brand identity, campaign graphics, and print design.', tools: ['Photoshop', 'Illustrator', 'Adobe Express', 'Canva'] },

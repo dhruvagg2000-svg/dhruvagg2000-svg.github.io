@@ -33,7 +33,11 @@ export function Experience() {
           {roles.map((role, index) => (
             <details className="timeline-item" key={role.company} open={index === 0 ? true : undefined}>
               <summary>
-                <span className="timeline-icon"><BriefcaseBusiness size={19} strokeWidth={1.65} /></span>
+                {role.logo ? (
+                  <span className="timeline-logo"><img src={role.logo} alt="" loading="lazy" decoding="async" /></span>
+                ) : (
+                  <span className="timeline-icon" aria-hidden="true"><BriefcaseBusiness size={19} strokeWidth={1.65} /></span>
+                )}
                 <span className="timeline-title"><strong>{role.title}</strong><span>{role.company}</span></span>
                 <span className="timeline-meta">
                   {role.period && <span>{role.period}</span>}
