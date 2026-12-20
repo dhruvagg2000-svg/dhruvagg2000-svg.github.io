@@ -230,6 +230,18 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'dhruv-tara-ai', client: 'Personal project', title: 'Dhruv Tara AI', category: 'Web & tech',
+    summary: 'A creative workspace with AI tool demos and free browser utilities for writing, coding, and working with documents.',
+    tools: ['React', 'Supabase', 'GitHub Pages'],
+    website: 'https://dhruvagg2000-svg.github.io/dhruv-tara-ai/',
+    image: publicAsset('media/dhruv-tara-ai.webp'),
+    imageAlt: 'Dhruv Tara AI homepage showing its purple wave illustration and AI tools',
+    details: [
+      { label: 'Tools', text: 'Visitors can try sample workflows and use browser tools for summarizing text, extracting keywords, checking sentiment, and creating QR codes.' },
+      { label: 'Workspace', text: 'Signed-in users can revisit their history and keep favorite tools in one place.' },
+    ],
+  },
+  {
     id: 'india-shelter-guru-nanak', client: 'India Shelter Finance', title: 'Guru Nanak Jayanti', category: 'Motion',
     summary: 'An animated doorway reveal for the Guru Nanak Jayanti greeting.',
     tools: ['Social creative', 'Vertical video'],
