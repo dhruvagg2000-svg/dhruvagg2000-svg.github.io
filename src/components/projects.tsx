@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { ArrowUpRight, Play, X } from 'lucide-react'
+import { ArrowUpRight, ChevronDown, Play, X } from 'lucide-react'
 import { profile, projects, type Project } from '../profile'
 import { ExternalLink, Reveal, SectionHeading } from './layout'
 
@@ -95,6 +95,11 @@ const projectSections = [
 
 export function Projects() {
   const [selected, setSelected] = useState<Project | null>(null)
+  const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({})
+
+  function toggleSection(id: string) {
+    setExpandedSections(sections => ({ ...sections, [id]: !sections[id] }))
+  }
 
   return (
     <section className="section work-section" id="work" aria-labelledby="work-title">
@@ -110,8 +115,21 @@ export function Projects() {
         </div>
         {projectSections.map(({ id, title, items }) => (
           <section className="project-group" id={id} aria-labelledby={`${id}-title`} key={id}>
-            <h3 id={`${id}-title`}>{title}</h3>
-            <div className={id === 'motion' ? 'project-grid project-reel-grid' : 'project-grid'}>
+            <div className="project-group-heading">
+              <h3 id={`${id}-title`}>{title}</h3>
+              <button
+                className="filter project-more"
+                type="button"
+                aria-expanded={Boolean(expandedSections[id])}
+                aria-controls={`${id}-projects`}
+                onClick={() => toggleSection(id)}
+              >
+                {expandedSections[id] ? 'Show less' : 'Show more'}
+                <span className="sr-only"> {title}</span>
+                <ChevronDown size={15} aria-hidden="true" />
+              </button>
+            </div>
+            <div className="project-grid" id={`${id}-projects`} data-collapsed={!expandedSections[id] || undefined}>
               {items.map(project => (
                 <Reveal className="project-reveal" key={project.id}>
                   <article className="project-card">
