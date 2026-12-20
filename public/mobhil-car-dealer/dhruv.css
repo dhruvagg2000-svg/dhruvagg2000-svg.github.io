@@ -1,0 +1,21 @@
+:root{--primary:#d71920;--rgba-primary-1:#fff0ef}
+.dc-logo{display:block;overflow:hidden;width:154px;height:76px;position:relative}
+.dc-logo img{position:absolute!important;width:190px!important;max-width:none!important;height:auto!important;left:-18px;top:-63px}
+.logo-header a:has(.dc-logo){vertical-align:middle}
+.dc-foot{background:#101318;color:white;padding:45px 0}
+.dc-foot .container,.dc-grid{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.dc-foot a{color:white}
+.dc-foot a:hover,.dc-panel a:hover{color:#ed3434}
+.dc-foot small,.dc-tag{display:block;letter-spacing:2px;font:bold 11px/2 Arial;text-transform:uppercase;color:#bdc4cf}
+.dc-tag{color:#c91921;margin-bottom:8px}
+.dc-panel{padding:65px 0}
+.dc-panel h2,.search-car h2{letter-spacing:-1px;color:#12161b}
+.dc-panel p{max-width:620px}
+.dc-grid a{flex:1;min-width:235px;font-weight:700;font-size:18px;color:#12161b}
+.dc-grid img{width:100%;aspect-ratio:1.65;object-fit:cover;border-radius:12px;margin-bottom:12px}
+.dc-grid span{color:#d71920;float:right}
+.dc-light{background:#f4f5f7}
+.search-car{border-radius:16px;box-shadow:0 14px 50px #0003}
+.search-car .btn-primary,.dc-panel .btn-primary{background:#d71920;border-color:#d71920;color:white}
+.dc-tip{font-size:14px;background:#f4f5f7;text-align:center;padding:12px}
+@media(max-width:991px){.dc-logo{width:121px;height:56px}.dc-logo img{width:140px!important;top:-47px;left:-10px}.dc-panel{padding:38px 0}.dc-foot .container{align-items:start;flex-direction:column}}
