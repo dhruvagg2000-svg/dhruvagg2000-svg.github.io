@@ -242,6 +242,18 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'dhruv-cars', client: 'Personal project', title: 'Dhruv Cars', category: 'Web & tech',
+    summary: 'A car dealership website for exploring brands and making inquiries about new and pre-owned cars.',
+    tools: ['HTML', 'CSS', 'JavaScript', 'GitHub Pages'],
+    website: 'https://dhruvagg2000-svg.github.io/Dhruv_cars',
+    image: publicAsset('media/dhruv-cars.webp'),
+    imageAlt: 'Dhruv Cars dealership homepage with its automotive hero banner',
+    details: [
+      { label: 'Brand browsing', text: 'The site showcases BMW, Mercedes-Benz, and Porsche with links to inquire about each brand.' },
+      { label: 'Inquiries', text: 'Visitors can ask about current prices and availability by phone or email.' },
+    ],
+  },
+  {
     id: 'india-shelter-guru-nanak', client: 'India Shelter Finance', title: 'Guru Nanak Jayanti', category: 'Motion',
     summary: 'An animated doorway reveal for the Guru Nanak Jayanti greeting.',
     tools: ['Social creative', 'Vertical video'],
