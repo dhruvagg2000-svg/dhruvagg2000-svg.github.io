@@ -234,8 +234,8 @@ export const projects: Project[] = [
     summary: 'A responsive jewellery catalogue for discovering everyday pieces, festive collections, and gifting ideas.',
     tools: ['HTML', 'CSS', 'JavaScript', 'GitHub Pages'],
     website: 'https://dhruvagg2000-svg.github.io/house-of-chahat/',
-    image: publicAsset('house-of-chahat/assets/ring-stack.webp'),
-    imageAlt: 'House of Chahat statement ring shown on a hand',
+    image: publicAsset('media/house-of-chahat.webp'),
+    imageAlt: 'House of Chahat homepage with its jewellery collection, ring and earrings photography',
     details: [
       { label: 'Catalogue', text: 'Visitors can search, sort, and filter jewellery, then open a quick view for each piece.' },
       { label: 'Wishlist and enquiries', text: 'The preview includes a local wishlist, a selection bag, and a sample enquiry generator.' },
