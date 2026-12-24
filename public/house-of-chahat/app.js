@@ -12,6 +12,7 @@ const icons = {
   truck:'<path d="M2 5h12v12H2zM14 9h4l4 4v4h-8"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/>',
   whatsapp:'<path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3 21l1.3-4.6a8.5 8.5 0 1 1 16.2-4.7Z"/><path d="M8 8c.4-1 1.3-1.2 1.6-.4l.8 1.7-.8 1c.9 1.9 2.6 3.4 4.5 4.1l1-1 1.8.8c.7.4.4 1.2-.3 1.7-2.7 1.6-8.7-2.3-8.6-7.9Z"/>',
   zoom:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M7.5 10.5h6M10.5 7.5v6"/>',
+  mail:'<rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 6.2 8.5-6.2"/><path d="m3.5 17.5 5.5-5M20.5 17.5l-5.5-5"/>',
   instagram:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/>'
 };
 function icon(name){return '<span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true">'+ (icons[name]||'') +'</svg></span>'}

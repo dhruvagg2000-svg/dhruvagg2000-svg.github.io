@@ -14,3 +14,31 @@
 @media(max-width:760px){.announcement{justify-content:flex-start;overflow:hidden;white-space:nowrap}.announcement span:nth-child(3){font-size:7px}.preview-tag{margin-left:auto}.highlights-section{padding-top:28px;padding-bottom:32px}.floating-wa{right:12px;bottom:12px;padding:11px 13px;font-size:11px}.floating-wa .icon{width:21px;height:21px}.styling-grid{grid-template-columns:repeat(3,210px);overflow:auto;scroll-snap-type:x mandatory;padding-bottom:8px;gap:12px}.styling-grid article{scroll-snap-align:start}.styling-grid img{height:200px}.contact-links{grid-template-columns:1fr;gap:12px}.contact-card{min-height:120px;padding:18px}.channel-section{padding:35px 5%;gap:22px}.channel-section .btn{width:100%;white-space:normal;flex-shrink:1}.detail-page{padding:22px 5% 60px}.detail-grid{grid-template-columns:1fr;gap:15px}.detail-copy{padding:10px 0}.detail-copy .btn{width:100%;max-width:none}.detail-copy h1{font-size:39px}.gallery-main{aspect-ratio:4/4.5}.quick-grid .gallery-main{aspect-ratio:1/1;max-height:42dvh}.quick-info{padding-top:20px}.pagination{gap:8px}.pagination .btn{padding:12px 10px;font-size:11px}.pagination span{font-size:11px}.product-actions small{font-size:10px}.product-title{line-height:1.3}.product-category{font-size:9px}.contact-card>span{max-width:100%}.modal-close{width:42px;height:42px}}
 @media(max-width:380px){.announcement span:nth-child(3){display:none}.product-actions small{display:block}.product-actions{align-items:flex-start;flex-direction:column;gap:0}}
 [hidden]{display:none!important}
+
+
+/* Contact cards: recognizable channel icons within the existing luxury palette. */
+.contact-links{gap:22px}
+.contact-card{
+  min-height:230px;padding:28px 18px 24px;border-radius:12px;
+  gap:7px;justify-content:flex-start;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.contact-card>.contact-icon{
+  width:56px;height:56px;border-radius:50%;margin:0 auto 8px;
+  padding:13px;color:#fff;box-shadow:0 6px 14px #30262115;
+}
+.contact-whatsapp .contact-icon{background:#167d46}
+.contact-email .contact-icon{background:var(--wine)}
+.contact-instagram .contact-icon{background:linear-gradient(135deg,#883ab4 5%,#c32f78 49%,#d95430 90%)}
+.contact-card .contact-detail{color:var(--muted);line-height:1.45;max-width:100%}
+.contact-card .contact-cta{color:var(--wine);font-weight:600;font-size:12px;margin-top:auto;padding-top:12px}
+.contact-card .contact-cta span{font-size:14px;margin-left:4px}
+.contact-card:hover{transform:translateY(-3px);box-shadow:0 10px 28px #41251b14}
+@media(max-width:760px){
+  .contact-links{gap:12px}
+  .contact-card{display:grid;grid-template-columns:52px minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:14px;row-gap:4px;min-height:120px;padding:18px 16px;text-align:left;align-items:center;justify-content:stretch}
+  .contact-card>.contact-icon{grid-column:1;grid-row:1 / 4;width:52px;height:52px;margin:0;padding:12px}
+  .contact-card>strong,.contact-card>.contact-detail,.contact-card>.contact-cta{grid-column:2;min-width:0}
+  .contact-card>.contact-cta{padding-top:3px;margin-top:0}
+}
+@media(prefers-reduced-motion:reduce){.contact-card:hover{transform:none}}
