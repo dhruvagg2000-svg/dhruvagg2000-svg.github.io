@@ -27,10 +27,11 @@
   width:56px;height:56px;border-radius:50%;margin:0 auto 8px;
   padding:6px;color:#fff;box-shadow:0 6px 14px #30262115;
 }
-.contact-whatsapp .contact-icon{background:#2db845;position:relative}
-.contact-whatsapp .contact-icon::before{content:"";position:absolute;inset:75% 65% 0 5%;background:inherit;clip-path:polygon(25% 0,100% 70%,0 100%)}
-.contact-whatsapp .contact-icon svg{position:relative}
-.contact-whatsapp .contact-icon path:last-child{fill:currentColor;stroke-width:1}
+.contact-card.contact-whatsapp>.contact-icon{padding:0;box-shadow:none;filter:drop-shadow(0 2px 4px #30262124)}
+[data-brand-link="facebook"]::before{
+  content:"";display:inline-block;width:1.55em;height:1.55em;margin-right:.45em;vertical-align:middle;
+  border-radius:50%;background:#0866ff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1600'%3E%3Cpath fill='white' d='M607 1600V1044H442V800H607V690Q607 296 997 296Q1090 296 1171 316V538Q1130 535 1076 535Q897 535 897 710V800H1158L1113 1044H897V1600Z'/%3E%3C/svg%3E") center/contain no-repeat;
+}
 .contact-instagram .contact-icon svg{transform:scale(1.1)}
 .contact-email .contact-icon{background:#000}
 .contact-email .contact-icon svg{stroke-width:1.2}
