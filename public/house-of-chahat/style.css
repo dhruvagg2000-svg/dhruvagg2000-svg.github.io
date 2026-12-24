@@ -25,11 +25,16 @@
 }
 .contact-card>.contact-icon{
   width:56px;height:56px;border-radius:50%;margin:0 auto 8px;
-  padding:13px;color:#fff;box-shadow:0 6px 14px #30262115;
+  padding:6px;color:#fff;box-shadow:0 6px 14px #30262115;
 }
-.contact-whatsapp .contact-icon{background:#167d46}
-.contact-email .contact-icon{background:var(--wine)}
-.contact-instagram .contact-icon{background:linear-gradient(135deg,#883ab4 5%,#c32f78 49%,#d95430 90%)}
+.contact-whatsapp .contact-icon{background:#2db845;position:relative}
+.contact-whatsapp .contact-icon::before{content:"";position:absolute;inset:75% 65% 0 5%;background:inherit;clip-path:polygon(25% 0,100% 70%,0 100%)}
+.contact-whatsapp .contact-icon svg{position:relative}
+.contact-whatsapp .contact-icon path:last-child{fill:currentColor;stroke-width:1}
+.contact-instagram .contact-icon svg{transform:scale(1.1)}
+.contact-email .contact-icon{background:#000}
+.contact-email .contact-icon svg{stroke-width:1.2}
+.contact-instagram .contact-icon{background:radial-gradient(circle at 15% 100%,#ffdb44 5%,#ff8046 29%,#ed277a 55%,#a12ca8 82%,#6745cf)}
 .contact-card .contact-detail{color:var(--muted);line-height:1.45;max-width:100%}
 .contact-card .contact-cta{color:var(--wine);font-weight:600;font-size:12px;margin-top:auto;padding-top:12px}
 .contact-card .contact-cta span{font-size:14px;margin-left:4px}
@@ -37,7 +42,7 @@
 @media(max-width:760px){
   .contact-links{gap:12px}
   .contact-card{display:grid;grid-template-columns:52px minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:14px;row-gap:4px;min-height:120px;padding:18px 16px;text-align:left;align-items:center;justify-content:stretch}
-  .contact-card>.contact-icon{grid-column:1;grid-row:1 / 4;width:52px;height:52px;margin:0;padding:12px}
+  .contact-card>.contact-icon{grid-column:1;grid-row:1 / 4;width:52px;height:52px;margin:0;padding:6px}
   .contact-card>strong,.contact-card>.contact-detail,.contact-card>.contact-cta{grid-column:2;min-width:0}
   .contact-card>.contact-cta{padding-top:3px;margin-top:0}
 }
