@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fcf8f3">
+<meta name="description" content="Discover the House of Chahat jewellery collection: delicate everyday pieces, romantic pendants, rings, earrings and festive favourites. Explore artificial jewellery and fashion accessories.">
+<meta property="og:title" content="House of Chahat | Jewellery with a touch of soul">
+<meta property="og:description" content="A little sparkle for every story. Explore artificial jewellery, rings, earrings and accessories.">
+<title>House of Chahat | Timeless jewels with a touch of soul</title>
+<link rel="icon" href="assets/brandmark.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<script src="model.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#collections">Skip to collections</a>
+<div class="announcement"><span>JEWELLERY WITH A TOUCH OF SOUL</span><span class="announce-dot">✦</span><span>Artificial jewellery &amp; fashion accessories</span><span class="preview-tag" data-mode-label>Catalogue review</span></div>
+<header class="header">
+  <div class="nav-wrap">
+    <button class="icon-btn menu-toggle" data-action="menu" aria-label="Open menu" aria-expanded="false"><span class="icon" data-icon="menu"></span></button>
+    <nav class="nav-links" aria-label="Main navigation"><a href="#collections">Collections</a><a href="#catalogue">Explore jewellery</a><a href="#reels">Reels</a></nav>
+    <a class="wordmark" href="#home" aria-label="House of Chahat home"><span class="brand-emblem">✧</span><span class="brand-top">HOUSE OF</span><span class="brand-name">CHAHAT</span></a>
+    <div class="header-actions"><a class="about-nav" href="#contact">Contact</a><button class="icon-btn" data-action="search" aria-label="Search jewellery"><span class="icon" data-icon="search"></span></button><button class="icon-btn counted" data-action="wishlist" aria-label="Open wishlist"><span class="icon" data-icon="heart"></span><span id="wishCount" class="count" hidden>0</span></button><button class="icon-btn counted" data-action="bag" aria-label="Open enquiry cart"><span class="icon" data-icon="bag"></span><span id="bagCount" class="count">0</span></button></div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" hidden aria-label="Mobile navigation"><a href="#collections">Collections</a><a href="#catalogue">Explore jewellery</a><a href="#reels">Reels</a><a href="#story">Our story</a><a href="#contact">Contact</a><a href="#faq">FAQs</a></nav>
+</header>
+<main id="home">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="small-rule"></span> THE HOUSE OF CHAHAT EDIT</p>
+      <h1>Little luxuries.<br><em>Endless love.</em></h1>
+      <p class="hero-text">Jewellery that feels like you. From delicate everyday sparkle to statement pieces for unforgettable moments.</p>
+      <div class="hero-actions"><a href="#catalogue" class="btn btn-dark">Explore the collection <span>↗</span></a><a href="#reels" class="text-link">Watch our reels <span>▶</span></a></div>
+      <div class="hero-foot"><span>01 / 03</span><div class="slider-controls"><button aria-label="Previous featured edit" data-action="hero-prev">←</button><button aria-label="Next featured edit" data-action="hero-next">→</button></div></div>
+    </div>
+    <div class="hero-visual" id="heroVisual">
+      <div class="hero-main"><img fetchpriority="high" decoding="async" id="heroImage" src="assets/ring-stack.webp" alt="Sparkling statement ring worn on a hand"><div class="hero-shade"></div><div class="hero-image-caption"><span>THE EVERYDAY EDIT</span><strong id="heroCaption">Your very own sparkle.</strong></div></div>
+      <div class="hero-secondary"><img decoding="async" id="heroInset" src="assets/rose-drops.webp" alt="Pink gemstone drop earrings"><span id="insetLabel">Delicate details</span></div>
+      <div class="seal" aria-hidden="true"><span>♡</span><small>WITH<br>LOVE</small></div>
+    </div>
+  </section>
+  <div class="services" aria-label="Highlights"><div><span class="icon" data-icon="sparkle"></span> Everyday & festive jewellery</div><div><span class="icon" data-icon="gift"></span> Thoughtful gifting ideas</div><div><span class="icon" data-icon="truck"></span> Personal jewellery enquiries</div></div>
+  <section class="section categories" id="collections">
+    <div class="section-title center"><p class="eyebrow">FIND YOUR SIGNATURE</p><h2>Made for <em>every moment.</em></h2><p>Find a little something to make your day yours.</p></div>
+    <div class="category-grid">
+      <button class="category" data-category="Earrings"><div class="category-image"><img src="assets/rose-drops.webp" alt="Pink drop earrings" loading="lazy"></div><div class="category-label">Earrings <span>↗</span></div></button>
+      <button class="category" data-category="Rings"><div class="category-image"><img src="assets/sparkle-stack.webp" alt="Gold-tone rings with clear stones" loading="lazy"></div><div class="category-label">Rings <span>↗</span></div></button>
+      <button class="category" data-category="Necklaces"><div class="category-image"><img src="assets/infinity.webp" alt="Infinity pendant necklaces" loading="lazy"></div><div class="category-label">Necklaces <span>↗</span></div></button>
+      <button class="category" data-category="Bracelets"><div class="category-image bracelet-cat"><img src="assets/bracelet.webp" alt="Tulip bracelet from House of Chahat" loading="lazy"></div><div class="category-label">Bracelets <span>↗</span></div></button>
+      <button class="category" data-category="Festive"><div class="category-image"><img src="assets/jhumka.webp" alt="Traditional statement jhumkas" loading="lazy"></div><div class="category-label">Festive <span>↗</span></div></button>
+    </div>
+  </section>
+  <section class="section highlights-section" id="featuredSection" hidden>
+  <div class="section-title spread"><div><p class="eyebrow">CURATED FOR YOU</p><h2>Featured <em>favourites.</em></h2></div><button class="text-link plain-btn" data-category="All">View collection ↗</button></div><div class="products" id="featuredProducts"></div>
+</section>
+<section class="section highlights-section" id="newArrivalsSection" hidden>
+ <div class="section-title spread"><div><p class="eyebrow">FRESH IN THE COLLECTION</p><h2>New <em>arrivals.</em></h2></div><button class="text-link plain-btn" data-category="New Arrivals">View new arrivals ↗</button></div><div class="products" id="newProducts"></div>
+</section>
+<section id="catalogue" class="section catalogue">
+    <div class="section-title spread"><div><p class="eyebrow">THE JEWELLERY BOX</p><h2>Objects of <em>affection.</em></h2></div><p>Find your favourite pieces, build your enquiry cart and confirm pricing with us.</p></div>
+    <div class="filter-row">
+      <div class="filters" id="filters" aria-label="Filter products"></div>
+      <div class="filter-tools"><label class="search-field"><span class="icon" data-icon="search"></span><input type="search" id="query" placeholder="Search pieces" aria-label="Search products"></label><label class="sort-label">Sort <select id="sort" aria-label="Sort products"><option value="featured">Featured</option><option value="new">New arrivals</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></label></div>
+    </div>
+    <p class="results-label" id="resultsLabel" aria-live="polite"></p>
+    <div class="products" id="products"></div>
+    <div class="pagination" id="pagination" hidden><button class="btn btn-outline" data-action="page-prev" id="prevPage">← Previous</button><span id="pageText" aria-live="polite"></span><button class="btn btn-outline" data-action="page-next" id="nextPage">Next →</button></div>
+  </section>
+  <section class="editorial">
+    <div class="editorial-image"><img src="assets/jhumka.webp" alt="Ornate pearl and gold-tone traditional jhumka earrings" loading="lazy"><img src="assets/pearl-choker.webp" alt="Traditional pearl choker necklace" loading="lazy"></div>
+    <div class="editorial-copy"><p class="eyebrow">THE FESTIVE EDIT</p><h2>Tradition with<br><em>a little magic.</em></h2><p>Statement jhumkas, luminous pearls and rich details. Discover pieces that feel right at home with your most special looks.</p><button class="btn btn-light" data-category="Festive">Explore festive jewellery <span>↗</span></button></div>
+  </section>
+  <section class="section reels" id="reels">
+    <div class="section-title spread"><div><p class="eyebrow">AS SEEN ON SOCIAL</p><h2>See the <em>sparkle in motion.</em></h2></div><a class="text-link" data-brand-link="youtube" href="https://youtube.com/@houseofchahat" target="_blank" rel="noopener">View all YouTube Shorts ↗</a></div>
+    <div class="reel-grid" id="reelGrid"></div>
+  </section>
+  <section class="story" id="story"><div class="story-inner"><div class="story-img"><img src="assets/flower-pendant.webp" alt="Flower-shaped pendant held in a hand" loading="lazy"><div class="story-logo"><img src="assets/brandmark.webp" alt="House of Chahat logo" loading="lazy"></div></div><div class="story-copy"><p class="eyebrow">THE HEART BEHIND THE HOUSE</p><h2>Timeless jewels.<br><em>A touch of soul.</em></h2><p>House of Chahat is about the small moments that deserve a little sparkle. From minimal everyday favourites to statement jewellery for special occasions, our collection celebrates your individuality.</p><p>Discover the latest pieces on our socials, find your inspiration and keep your favourites close.</p><a class="btn btn-dark" data-brand-link="instagram" href="https://www.instagram.com/houseofchahat7/" target="_blank" rel="noopener"><span class="icon" data-icon="instagram"></span> Find us on Instagram ↗</a></div></div></section>
+  <section class="section styling-section" id="styling"><div class="section-title center"><p class="eyebrow">STYLE IT YOUR WAY</p><h2>Little details, <em>big feeling.</em></h2></div><div class="styling-grid"><article><img src="assets/solitaire.webp" alt="Delicate solitaire ring styling" loading="lazy" decoding="async"><div><h3>Everyday sparkle</h3><p>Keep it simple with a delicate ring and minimal earrings.</p><button class="text-link plain-btn" data-category="Rings">Explore rings ↗</button></div></article><article><img src="assets/jhumka.webp" alt="Ornate traditional earrings" loading="lazy" decoding="async"><div><h3>Festive favourites</h3><p>Let statement earrings complement richer fabrics and traditional looks.</p><button class="text-link plain-btn" data-category="Festive">Explore festive pieces ↗</button></div></article><article><img src="assets/flower-pendant.webp" alt="Flower-shaped pendant" loading="lazy" decoding="async"><div><h3>A little gift of love</h3><p>A dainty pendant is a beautiful way to celebrate meaningful moments.</p><button class="text-link plain-btn" data-category="Necklaces">Explore necklaces ↗</button></div></article></div></section>
+<section class="channel-section" id="channel"><div><p class="eyebrow">STAY IN THE LOOP</p><h2>Join our <em>WhatsApp Channel.</em></h2><p>Discover the latest collection updates, styling inspiration and news from House of Chahat.</p></div><a class="btn btn-light" data-brand-link="channel" href="https://whatsapp.com/channel/0029Vb7C7E61iUxhhXXSDY2U" target="_blank" rel="noopener noreferrer"><span class="icon" data-icon="whatsapp"></span> Join Our WhatsApp Channel ↗</a></section>
+<section class="section contact-section" id="contact"><div class="section-title center"><p class="eyebrow">WE ARE HERE FOR YOU</p><h2>Let's <em>connect.</em></h2><p>For pricing, availability or any questions, reach us through our official channels.</p></div><div class="contact-links"><button class="contact-card" data-action="bag"><span class="icon" data-icon="whatsapp"></span><strong>WhatsApp enquiry</strong><span data-brand-phone>+91 90535 43789</span><span class="text-link">Get Price on WhatsApp ↗</span></button><a class="contact-card" data-brand-link="email" data-preserve-label="true" href="mailto:houseofchahat7@gmail.com"><strong>Email us</strong><span data-brand-email>houseofchahat7@gmail.com</span></a><a class="contact-card" data-brand-link="instagram" href="https://www.instagram.com/houseofchahat7/" target="_blank" rel="noopener noreferrer"><span class="icon" data-icon="instagram"></span><strong>Instagram</strong><span>@houseofchahat7</span></a></div></section>
+<section class="section" id="marketplaces" hidden><div class="section-title center"><h2>Find us <em>online.</em></h2></div><div id="marketplaceLinks" class="marketplace-links"></div></section>
+<section class="section faq" id="faq"><div class="section-title center"><p class="eyebrow">HERE TO HELP</p><h2>A little <em>more to know.</em></h2></div><div class="faq-list">
+    <details><summary>How can I confirm shipping?</summary><p data-brand-copy="shippingText">Confirm shipping destinations, delivery estimates and charges with our team.</p></details>
+    <details><summary>How do I see the latest prices and availability?</summary><p>Add your favourite pieces to the enquiry cart, review your message and request confirmed pricing and availability on WhatsApp.</p></details>
+    <details><summary>How should I care for my jewellery?</summary><p>Keep your pieces dry, store them separately and avoid direct contact with perfume, lotions and harsh cleaning products. Confirm specific care instructions for each piece with the brand.</p></details>
+    <details><summary>Can I place an order through this website?</summary><p>This catalogue lets you send a product enquiry. Our team can confirm product details and next steps. No online payments or checkout are processed here.</p></details>
+    <details><summary>What about returns and exchanges?</summary><p data-brand-copy="returnsText">Please confirm the applicable return and exchange policy with House of Chahat before purchase.</p></details>
+  </div></section>
+</main>
+<footer class="footer"><div class="footer-top"><div class="footer-brand"><a class="wordmark" href="#home"><span class="brand-emblem">✧</span><span class="brand-top">HOUSE OF</span><span class="brand-name">CHAHAT</span></a><p>Timeless jewels with a touch of soul.</p></div><div><h3>Discover</h3><a href="#collections">Collections</a><a href="#catalogue">Jewellery gallery</a><a href="#reels">YouTube Shorts</a><a href="#story">Our story</a></div><div><h3>Connect</h3><a data-brand-link="instagram" href="https://www.instagram.com/houseofchahat7/" target="_blank" rel="noopener">Instagram ↗</a><a data-brand-link="facebook" href="https://www.facebook.com/share/p/1EZVZVmRGt/" target="_blank" rel="noopener">Facebook ↗</a><a data-brand-link="youtube" href="https://youtube.com/@houseofchahat" target="_blank" rel="noopener">YouTube ↗</a><a data-brand-link="email" href="mailto:houseofchahat7@gmail.com">houseofchahat7@gmail.com</a></div><div><h3>Customer care</h3><a href="#faq">Frequently asked questions</a><a data-brand-link="whatsapp" data-show-number="true" href="https://wa.me/919053543789" target="_blank" rel="noopener noreferrer">+91 90535 43789</a><a data-brand-link="channel" href="https://whatsapp.com/channel/0029Vb7C7E61iUxhhXXSDY2U" target="_blank" rel="noopener noreferrer">WhatsApp Channel ↗</a><p>Jewellery and fashion accessories</p></div></div><div class="privacy-note" id="privacy"><p><strong>Privacy &amp; cookies</strong> — Wishlist and enquiry selections stay in this browser. Messages are sent only if you choose to send them in WhatsApp. Third-party social and video services have their own privacy policies.</p><div id="privacyControls" hidden><span id="analyticsStatus">Analytics off</span><button data-action="analytics-allow" class="plain-btn">Allow optional analytics</button><button data-action="analytics-deny" class="plain-btn">Decline / withdraw</button></div></div><div class="footer-bottom"><span>© <span id="year">2026</span> House of Chahat <span data-mode-label>· Catalogue review</span></span><span>Designed with love in India ♡</span></div></footer>
+<button class="floating-wa" data-action="bag" aria-label="Get Price on WhatsApp — open enquiry cart"><span class="icon" data-icon="whatsapp"></span><span>Get Price on WhatsApp</span><span class="floating-count" id="floatingCount"></span></button>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog id="panel" class="panel" aria-labelledby="panelTitle"><div class="panel-header"><h2 id="panelTitle">Enquiry cart</h2><button data-action="close-panel" class="icon-btn" aria-label="Close"><span class="icon" data-icon="close"></span></button></div><div id="panelContent" class="panel-content"></div></dialog>
+<dialog id="quickView" class="modal"><button data-action="close-quick" class="modal-close icon-btn" aria-label="Close product"><span class="icon" data-icon="close"></span></button><div id="quickContent"></div></dialog>
+<dialog id="videoDialog" class="video-modal"><button data-action="close-video" class="modal-close icon-btn" aria-label="Close video"><span class="icon" data-icon="close"></span></button><div id="videoContent"></div></dialog>
+<dialog id="zoomDialog" class="zoom-modal" aria-label="Product image zoom"><button data-action="close-zoom" class="modal-close icon-btn" aria-label="Close zoom"><span class="icon" data-icon="close"></span></button><div id="zoomContent"></div></dialog>
+</body>
+</html>

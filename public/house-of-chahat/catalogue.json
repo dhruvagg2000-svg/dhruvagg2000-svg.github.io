@@ -1,0 +1,386 @@
+[
+  {
+    "id": "stack",
+    "slug": "the-statement-stack",
+    "name": "The Statement Stack",
+    "sku": "HOC-REF-001",
+    "category": "Rings",
+    "subcategory": "Statement rings",
+    "images": [
+      {
+        "src": "assets/ring-stack.webp",
+        "thumbnail": "assets/ring-stack.webp",
+        "alt": "The Statement Stack",
+        "width": 345,
+        "height": 380
+      }
+    ],
+    "description": "A bold ring with a clear centre stone and a layered gold-tone band. A statement detail for a special occasion or a little everyday glamour.",
+    "material": null,
+    "availability": null,
+    "featured": true,
+    "newArrival": false,
+    "approved": false,
+    "tag": "Statement edit"
+  },
+  {
+    "id": "rose",
+    "slug": "rose-drop-earrings",
+    "name": "Rose Drop Earrings",
+    "sku": "HOC-REF-002",
+    "category": "Earrings",
+    "subcategory": "Drop earrings",
+    "images": [
+      {
+        "src": "assets/rose-drops.webp",
+        "thumbnail": "assets/rose-drops.webp",
+        "alt": "Rose Drop Earrings",
+        "width": 344,
+        "height": 332
+      }
+    ],
+    "description": "Delicate pink-toned drops suspended from a slender hoop. A lovely way to add a soft pop of colour.",
+    "material": null,
+    "availability": null,
+    "featured": true,
+    "newArrival": false,
+    "approved": false,
+    "tag": "Everyday edit"
+  },
+  {
+    "id": "infinity",
+    "slug": "forever-infinity-pendant",
+    "name": "Forever Infinity Pendant",
+    "sku": "HOC-REF-003",
+    "category": "Necklaces",
+    "subcategory": "Pendants",
+    "images": [
+      {
+        "src": "assets/infinity.webp",
+        "thumbnail": "assets/infinity.webp",
+        "alt": "Forever Infinity Pendant",
+        "width": 344,
+        "height": 332
+      }
+    ],
+    "description": "The infinity silhouette is a little symbol of forever. A sweet piece to layer or wear on its own.",
+    "material": null,
+    "availability": null,
+    "featured": true,
+    "newArrival": false,
+    "approved": false,
+    "tag": "Gifting edit"
+  },
+  {
+    "id": "jhumka",
+    "slug": "heritage-pearl-jhumkas",
+    "name": "Heritage Pearl Jhumkas",
+    "sku": "HOC-REF-004",
+    "category": "Festive",
+    "subcategory": "Jhumkas",
+    "images": [
+      {
+        "src": "assets/jhumka.webp",
+        "thumbnail": "assets/jhumka.webp",
+        "alt": "Heritage Pearl Jhumkas",
+        "width": 346,
+        "height": 464
+      }
+    ],
+    "description": "Ornate traditional jhumkas with intricate motifs and a pearl-style fringe, designed to complement festive outfits.",
+    "material": null,
+    "availability": null,
+    "featured": true,
+    "newArrival": false,
+    "approved": false,
+    "tag": "Festive edit"
+  },
+  {
+    "id": "solitaire",
+    "slug": "everyday-solitaire-ring",
+    "name": "Everyday Solitaire Ring",
+    "sku": "HOC-REF-005",
+    "category": "Rings",
+    "subcategory": "Solitaire styles",
+    "images": [
+      {
+        "src": "assets/solitaire.webp",
+        "thumbnail": "assets/solitaire.webp",
+        "alt": "Everyday Solitaire Ring",
+        "width": 344,
+        "height": 332
+      }
+    ],
+    "description": "A classic clear centre stone set on a delicate beaded band. Wear on its own or pair with a favourite stack.",
+    "material": null,
+    "availability": null,
+    "featured": false,
+    "newArrival": false,
+    "approved": false,
+    "tag": null
+  },
+  {
+    "id": "flower",
+    "slug": "little-bloom-pendant",
+    "name": "Little Bloom Pendant",
+    "sku": "HOC-REF-006",
+    "category": "Necklaces",
+    "subcategory": "Pendants",
+    "images": [
+      {
+        "src": "assets/flower-pendant.webp",
+        "thumbnail": "assets/flower-pendant.webp",
+        "alt": "Little Bloom Pendant",
+        "width": 344,
+        "height": 449
+      }
+    ],
+    "description": "A petite flower-inspired pendant with four sparkling petals, perfect for subtle everyday styling.",
+    "material": null,
+    "availability": null,
+    "featured": false,
+    "newArrival": false,
+    "approved": false,
+    "tag": "Gifting edit"
+  },
+  {
+    "id": "hearts",
+    "slug": "tiny-red-hearts",
+    "name": "Tiny Red Hearts",
+    "sku": "HOC-REF-007",
+    "category": "Earrings",
+    "subcategory": "Stud earrings",
+    "images": [
+      {
+        "src": "assets/red-hearts.webp",
+        "thumbnail": "assets/red-hearts.webp",
+        "alt": "Tiny Red Hearts",
+        "width": 347,
+        "height": 455
+      }
+    ],
+    "description": "A playful pair of sculptural red heart earrings that bring a little romance to your look.",
+    "material": null,
+    "availability": null,
+    "featured": false,
+    "newArrival": false,
+    "approved": false,
+    "tag": null
+  },
+  {
+    "id": "bracelet",
+    "slug": "tulip-bracelet",
+    "name": "Tulip Bracelet",
+    "sku": "HOC-REF-008",
+    "category": "Bracelets",
+    "subcategory": "Charm bracelets",
+    "images": [
+      {
+        "src": "assets/bracelet.webp",
+        "thumbnail": "assets/bracelet.webp",
+        "alt": "Tulip Bracelet",
+        "width": 77,
+        "height": 77
+      }
+    ],
+    "description": "A floral-inspired bracelet featured on the brand’s original YouTube Shorts.",
+    "material": null,
+    "availability": null,
+    "featured": false,
+    "newArrival": false,
+    "approved": false,
+    "tag": null
+  },
+  {
+    "id": "sparkle",
+    "slug": "golden-sparkle-stack",
+    "name": "Golden Sparkle Stack",
+    "sku": "HOC-REF-009",
+    "category": "Rings",
+    "subcategory": "Stack rings",
+    "images": [
+      {
+        "src": "assets/sparkle-stack.webp",
+        "thumbnail": "assets/sparkle-stack.webp",
+        "alt": "Golden Sparkle Stack",
+        "width": 345,
+        "height": 462
+      }
+    ],
+    "description": "A collection of gold-tone ring styles with sparkling clear stones, ideal for exploring layered looks.",
+    "material": null,
+    "availability": null,
+    "featured": false,
+    "newArrival": false,
+    "approved": false,
+    "tag": null
+  },
+  {
+    "id": "hoops",
+    "slug": "dainty-charm-hoops",
+    "name": "Dainty Charm Hoops",
+    "sku": "HOC-REF-010",
+    "category": "Earrings",
+    "subcategory": "Hoops",
+    "images": [
+      {
+        "src": "assets/hoops.webp",
+        "thumbnail": "assets/hoops.webp",
+        "alt": "Dainty Charm Hoops",
+        "width": 344,
+        "height": 299
+      }
+    ],
+    "description": "Petite hoops with colourful charm details. Explore the pink and green variations seen in the brand’s collection.",
+    "material": null,
+    "availability": null,
+    "featured": false,
+    "newArrival": false,
+    "approved": false,
+    "tag": null
+  },
+  {
+    "id": "proposal",
+    "slug": "forever-statement-ring",
+    "name": "Forever Statement Ring",
+    "sku": "HOC-REF-011",
+    "category": "Rings",
+    "subcategory": "Statement rings",
+    "images": [
+      {
+        "src": "assets/proposal.webp",
+        "thumbnail": "assets/proposal.webp",
+        "alt": "Forever Statement Ring",
+        "width": 344,
+        "height": 446
+      }
+    ],
+    "description": "A striking clear centre stone and a stacked band silhouette, featured in the brand’s original reels.",
+    "material": null,
+    "availability": null,
+    "featured": false,
+    "newArrival": false,
+    "approved": false,
+    "tag": null
+  },
+  {
+    "id": "pearl",
+    "slug": "pearl-heart-drops",
+    "name": "Pearl Heart Drops",
+    "sku": "HOC-REF-012",
+    "category": "Earrings",
+    "subcategory": "Drop earrings",
+    "images": [
+      {
+        "src": "assets/pearl-heart.webp",
+        "thumbnail": "assets/pearl-heart.webp",
+        "alt": "Pearl Heart Drops",
+        "width": 342,
+        "height": 235
+      }
+    ],
+    "description": "Soft luminous heart-shaped drops on a gold-tone hook, a romantic little detail.",
+    "material": null,
+    "availability": null,
+    "featured": false,
+    "newArrival": false,
+    "approved": false,
+    "tag": null
+  },
+  {
+    "id": "temple",
+    "slug": "royal-temple-pendant",
+    "name": "Royal Temple Pendant",
+    "sku": "HOC-REF-013",
+    "category": "Festive",
+    "subcategory": "Pendants",
+    "images": [
+      {
+        "src": "assets/temple-pendant.webp",
+        "thumbnail": "assets/temple-pendant.webp",
+        "alt": "Royal Temple Pendant",
+        "width": 345,
+        "height": 236
+      }
+    ],
+    "description": "A traditional circular pendant with red and green details and pearl-style accents.",
+    "material": null,
+    "availability": null,
+    "featured": false,
+    "newArrival": false,
+    "approved": false,
+    "tag": null
+  },
+  {
+    "id": "choker",
+    "slug": "heritage-pearl-choker",
+    "name": "Heritage Pearl Choker",
+    "sku": "HOC-REF-014",
+    "category": "Festive",
+    "subcategory": "Chokers",
+    "images": [
+      {
+        "src": "assets/pearl-choker.webp",
+        "thumbnail": "assets/pearl-choker.webp",
+        "alt": "Heritage Pearl Choker",
+        "width": 344,
+        "height": 236
+      }
+    ],
+    "description": "Layered strands of pearl-style beads with a detailed traditional centrepiece.",
+    "material": null,
+    "availability": null,
+    "featured": false,
+    "newArrival": false,
+    "approved": false,
+    "tag": null
+  },
+  {
+    "id": "emerald",
+    "slug": "emerald-heritage-drops",
+    "name": "Emerald Heritage Drops",
+    "sku": "HOC-REF-015",
+    "category": "Festive",
+    "subcategory": "Statement earrings",
+    "images": [
+      {
+        "src": "assets/emerald.webp",
+        "thumbnail": "assets/emerald.webp",
+        "alt": "Emerald Heritage Drops",
+        "width": 159,
+        "height": 159
+      }
+    ],
+    "description": "Intricate statement earrings with green accents and a decorative fringe.",
+    "material": null,
+    "availability": null,
+    "featured": false,
+    "newArrival": false,
+    "approved": false,
+    "tag": null
+  },
+  {
+    "id": "earcuff",
+    "slug": "delicate-ear-cuff",
+    "name": "Delicate Ear Cuff",
+    "sku": "HOC-REF-016",
+    "category": "Earrings",
+    "subcategory": "Ear cuffs",
+    "images": [
+      {
+        "src": "assets/earcuff.webp",
+        "thumbnail": "assets/earcuff.webp",
+        "alt": "Delicate Ear Cuff",
+        "width": 77,
+        "height": 77
+      }
+    ],
+    "description": "A decorative cuff for adding a little detail to your ear styling. See the original video for a closer look.",
+    "material": null,
+    "availability": null,
+    "featured": false,
+    "newArrival": false,
+    "approved": false,
+    "tag": null
+  }
+]
