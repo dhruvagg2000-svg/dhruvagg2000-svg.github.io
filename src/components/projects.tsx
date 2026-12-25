@@ -53,7 +53,7 @@ function ProjectDialog({ project, close }: { project: Project | null; close: () 
         <article className="dialog-content">
           <button className="icon-button dialog-close" aria-label="Close project details" onClick={dismiss}><X size={21} /></button>
           {project.video ? (
-            <video className="project-video" src={project.video} poster={project.image} controls playsInline preload="none" aria-label={project.title} />
+            <video className={project.category === 'Logo design' ? 'project-video project-video-logo' : 'project-video'} src={project.video} poster={project.image} controls playsInline preload="none" aria-label={project.title} />
           ) : (
             <div className={`dialog-image media-${project.id}${project.category === 'Branding' ? ' dialog-image-creative' : ''}`}><ProjectVisual project={project} /></div>
           )}
@@ -90,6 +90,7 @@ function ProjectDialog({ project, close }: { project: Project | null; close: () 
 const projectSections = [
   { id: 'websites', title: 'Websites', items: projects.filter(project => project.website) },
   { id: 'creatives', title: 'Creatives', items: projects.filter(project => project.category === 'Branding') },
+  { id: 'logos', title: 'Logos', items: projects.filter(project => project.category === 'Logo design') },
   { id: 'motion', title: 'Motion & video', items: projects.filter(project => project.category === 'Motion') },
 ]
 
@@ -105,7 +106,7 @@ export function Projects() {
     <section className="section work-section" id="work" aria-labelledby="work-title">
       <div className="shell">
         <SectionHeading id="work-title" eyebrow="Portfolio" title="Selected" accent="work.">
-          <p>Websites, brand campaigns, and motion design.</p>
+          <p>Websites, brand campaigns, logos, and motion design.</p>
         </SectionHeading>
         <div className="work-controls">
           <nav className="filters work-jumps" aria-label="Portfolio sections">
@@ -133,11 +134,11 @@ export function Projects() {
               {items.map(project => (
                 <Reveal className="project-reveal" key={project.id}>
                   <article className="project-card">
-                    <div className={`project-media media-${project.id}${project.video ? ' project-media-reel' : project.category === 'Branding' ? ' project-media-creative' : ''}`}>
+                    <div className={`project-media media-${project.id}${project.category === 'Logo design' ? ' project-media-logo' : project.video ? ' project-media-reel' : project.category === 'Branding' ? ' project-media-creative' : ''}`}>
                       <ProjectVisual project={project} />
                       {(project.website || project.video) && (
                         <span className="project-category">
-                          {project.video && <Play size={11} aria-hidden="true" />}{project.website ? 'Website' : 'Reel'}
+                          {project.video && <Play size={11} aria-hidden="true" />}{project.website ? 'Website' : project.category === 'Logo design' ? 'Logo reveal' : 'Reel'}
                         </span>
                       )}
                     </div>

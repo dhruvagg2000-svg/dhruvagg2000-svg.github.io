@@ -107,7 +107,7 @@ export const certifications = [
   { title: 'Web Development', place: 'Apna' },
 ]
 
-type Category = 'Branding' | 'Motion' | 'Web & tech'
+type Category = 'Branding' | 'Logo design' | 'Motion' | 'Web & tech'
 export type Project = {
   id: string
   client: string
@@ -230,15 +230,27 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: 'house-of-chahat', client: 'Website design preview', title: 'House of Chahat', category: 'Web & tech',
+    id: 'house-of-chahat', client: 'Jewellery catalogue', title: 'House of Chahat', category: 'Web & tech',
     summary: 'A responsive jewellery catalogue for discovering everyday pieces, festive collections, and gifting ideas.',
-    tools: ['HTML', 'CSS', 'JavaScript', 'GitHub Pages'],
+    tools: ['HTML', 'CSS', 'JavaScript'],
     website: 'https://houseofchahat.com/',
-    image: publicAsset('media/house-of-chahat.webp'),
-    imageAlt: 'House of Chahat homepage with its jewellery collection, ring and earrings photography',
+    image: publicAsset('media/house-of-chahat-home.webp'),
+    imageAlt: 'House of Chahat homepage with its gold wordmark and jewellery photography',
     details: [
       { label: 'Catalogue', text: 'Visitors can search, sort, and filter jewellery, then open a quick view for each piece.' },
-      { label: 'Wishlist and enquiries', text: 'The preview includes a local wishlist, a selection bag, and a sample enquiry generator.' },
+      { label: 'Wishlist and enquiries', text: 'Visitors can save favourites and confirm prices and availability with the team on WhatsApp.' },
+    ],
+  },
+  {
+    id: 'house-of-chahat-logo', client: 'House of Chahat', title: 'House of Chahat logo & reveal', category: 'Logo design',
+    summary: 'A gold jewellery wordmark with a gemstone-set ring, paired with a ten-second animated reveal.',
+    tools: ['Logo design', 'Motion design'],
+    image: publicAsset('media/house-of-chahat-logo.webp'),
+    imageAlt: 'House of Chahat gold wordmark with a gem-set ring, chain and pendant',
+    video: publicAsset('media/house-of-chahat-logo-reveal.mp4'),
+    details: [
+      { label: 'Wordmark', text: 'A gemstone-set ring forms the C, with a fine chain and pendant worked into the gold lettering.' },
+      { label: 'Logo reveal', text: 'Gold light traces the mark through a field of floating gemstones before the full wordmark appears.' },
     ],
   },
   {
