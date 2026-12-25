@@ -233,7 +233,7 @@ export const projects: Project[] = [
     id: 'house-of-chahat', client: 'Website design preview', title: 'House of Chahat', category: 'Web & tech',
     summary: 'A responsive jewellery catalogue for discovering everyday pieces, festive collections, and gifting ideas.',
     tools: ['HTML', 'CSS', 'JavaScript', 'GitHub Pages'],
-    website: 'https://dhruvagg2000-svg.github.io/house-of-chahat/',
+    website: 'https://houseofchahat.com/',
     image: publicAsset('media/house-of-chahat.webp'),
     imageAlt: 'House of Chahat homepage with its jewellery collection, ring and earrings photography',
     details: [
